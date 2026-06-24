@@ -14,3 +14,13 @@ test("parses wine cards into structured wines", () => {
   // price is either a number or null, never NaN
   expect(w.pricePln === null || Number.isFinite(w.pricePln)).toBe(true);
 });
+
+test("extracts grape and country from product cards", () => {
+  const wines = parseLidlPage(html, "red");
+  // most cards carry a grape and country attribute link
+  expect(wines.filter((w) => w.grape).length).toBeGreaterThan(wines.length / 2);
+  expect(wines.filter((w) => w.country).length).toBeGreaterThan(wines.length / 2);
+  // the first card has known values
+  expect(wines[0].grape).toBe("Saperavi");
+  expect(wines[0].country).toBe("Gruzja");
+});
