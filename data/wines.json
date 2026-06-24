@@ -1,0 +1,3584 @@
+[
+  {
+    "id": 1,
+    "category": "white",
+    "name": "Jacob's Creek, Chardonnay",
+    "pricePln": 31.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/jacob-s-creek-chardonnay"
+  },
+  {
+    "id": 2,
+    "category": "white",
+    "name": "Luc Belaire Brut Gold",
+    "pricePln": 149.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/luc-belaire-brut-gold"
+  },
+  {
+    "id": 3,
+    "category": "white",
+    "name": "24 Carati Bianco",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/24-carati-bianco-tenuta-antonini"
+  },
+  {
+    "id": 4,
+    "category": "white",
+    "name": "Biscargo Orapasso IGT Veneto",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/oropasso-biscardo"
+  },
+  {
+    "id": 5,
+    "category": "white",
+    "name": "Faustino VII Sauvignon Blanc",
+    "pricePln": 34.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-vii-sauvignon-blanc-12-5-750ml"
+  },
+  {
+    "id": 6,
+    "category": "white",
+    "name": "Faustino VII Rioja Blanco",
+    "pricePln": 34.99,
+    "grape": "Viura",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-vii-blanco-12-5-750ml"
+  },
+  {
+    "id": 7,
+    "category": "white",
+    "name": "Faustino V Rioja Reserva",
+    "pricePln": 79.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-reserva-v-14-750ml"
+  },
+  {
+    "id": 8,
+    "category": "white",
+    "name": "Faustino I Rioja Gran Reserva",
+    "pricePln": 109.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-i-gran-reserva-14-750ml"
+  },
+  {
+    "id": 9,
+    "category": "white",
+    "name": "Faustino I Rioja Blanco Gran Reserva",
+    "pricePln": 109.99,
+    "grape": "Chardonnay",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-i-blanco-gran-reserva-12-5-750ml"
+  },
+  {
+    "id": 10,
+    "category": "white",
+    "name": "Faustino Cava Brut",
+    "pricePln": 59.99,
+    "grape": "Chardonnay",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-cava-brut-reserva-12-750ml"
+  },
+  {
+    "id": 11,
+    "category": "white",
+    "name": "Zonin Prosecco Frizzante",
+    "pricePln": 42.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zonin-prosecco-frizzante-doc10-5-750ml"
+  },
+  {
+    "id": 12,
+    "category": "white",
+    "name": "Zonin Gran Cuvée Extra Dry",
+    "pricePln": 34.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zonin-gran-cuvee-11-750ml"
+  },
+  {
+    "id": 13,
+    "category": "white",
+    "name": "Alteza Reserva Branco, Casa Santos Lima",
+    "pricePln": 38.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/alteza-reserva-vr-lisboa-but-750ml-alk-12-5-biale-wytrawne-portugalia"
+  },
+  {
+    "id": 14,
+    "category": "white",
+    "name": "Arrojo Branco, Companhia dos Vinhos do Douro",
+    "pricePln": 45.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/arrojo-douro-but-750ml-alk-12-5-biale-polwytrawne-portugal"
+  },
+  {
+    "id": 15,
+    "category": "white",
+    "name": "Meoru Vermentino di Gallura DOCG Superiore",
+    "pricePln": 72.99,
+    "grape": "Vermentino",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/meoru-vermentino-di-gallura-docg-biale-wytrawne-but-750ml-alk-14-italia"
+  },
+  {
+    "id": 16,
+    "category": "white",
+    "name": "Kubila, Ottoventi",
+    "pricePln": 45.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/kubila-igt-terre-siciliane-bianco-but-750ml-alk-12-biale-wytrawne-italia"
+  },
+  {
+    "id": 17,
+    "category": "white",
+    "name": "Il Palazzo Vermentino Toscana",
+    "pricePln": 62.99,
+    "grape": "Vermentino",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/il-palazzo-toscana-igt-vermentino-but-750ml-alk-13-biale-wytrawne-italia"
+  },
+  {
+    "id": 18,
+    "category": "white",
+    "name": "Caos Terre d’Abruzzo Bianco, Citra",
+    "pricePln": 37.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/caos-bianco-terre-d-abruzzo-igt-but-750-ml-alk-12-biale-polwytrawne-italia"
+  },
+  {
+    "id": 19,
+    "category": "white",
+    "name": "Souvignier Gris “Etos”, Winnica Warto",
+    "pricePln": 79.99,
+    "grape": "Souvignier Gris",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/souvignier-gris-etos-winnica-warto"
+  },
+  {
+    "id": 20,
+    "category": "white",
+    "name": "Orange “Etos”, Winnica Warto",
+    "pricePln": 89.99,
+    "grape": "wieloszczepowe",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/orange-etos-winnica-warto"
+  },
+  {
+    "id": 21,
+    "category": "white",
+    "name": "Sauvitage “Etos”, Winnica Warto",
+    "pricePln": 79.99,
+    "grape": "Sauvitage",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvitage-etos-winnica-warto"
+  },
+  {
+    "id": 22,
+    "category": "white",
+    "name": "Piryt, Winnica Senator",
+    "pricePln": 79.99,
+    "grape": "wieloszczepowe",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/piryt"
+  },
+  {
+    "id": 23,
+    "category": "white",
+    "name": "Heliotrop, Winnica Senator",
+    "pricePln": 79.99,
+    "grape": "Roter Riesling",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/heliotrop"
+  },
+  {
+    "id": 24,
+    "category": "white",
+    "name": "Cloudy Bay Sauvignon Blanc 2024",
+    "pricePln": 136.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cloudy-bay-sauvignon-blanc-2024"
+  },
+  {
+    "id": 25,
+    "category": "white",
+    "name": "Champagne Ruinart de Ruinart",
+    "pricePln": 298.99,
+    "grape": "Noir",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/champagne-ruinart-de-ruinart"
+  },
+  {
+    "id": 26,
+    "category": "white",
+    "name": "Champagne Veuve Clicquot Brut w kartoniku",
+    "pricePln": 259.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/champagne-veuve-clicquot-brut-w-kartoniku"
+  },
+  {
+    "id": 27,
+    "category": "white",
+    "name": "Riesling Waltraud, Torres",
+    "pricePln": 59.99,
+    "grape": "Riesling",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/waltraud-riesling"
+  },
+  {
+    "id": 28,
+    "category": "white",
+    "name": "Riesling Hessenstein, Prinz von Hessen",
+    "pricePln": 49.99,
+    "grape": "Riesling",
+    "country": "Niemcy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/riesling-hessenstein"
+  },
+  {
+    "id": 29,
+    "category": "white",
+    "name": "Viognier, Medusa",
+    "pricePln": 49.99,
+    "grape": "",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/medusa-viognier"
+  },
+  {
+    "id": 30,
+    "category": "white",
+    "name": "Chardonnay, Marques de Casa Concha",
+    "pricePln": 72.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/marques-de-casa-concha-chardonnay"
+  },
+  {
+    "id": 31,
+    "category": "white",
+    "name": "Chardonnay on Lees, Gran Viña Sol, Torres",
+    "pricePln": 49.99,
+    "grape": "Chardonnay",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/gran-vina-sol"
+  },
+  {
+    "id": 32,
+    "category": "white",
+    "name": "Orange, Bedoba",
+    "pricePln": 69.99,
+    "grape": "Kisi",
+    "country": "Gruzja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bedoba-orange"
+  },
+  {
+    "id": 33,
+    "category": "white",
+    "name": "Anna de Codorniu Cava Brut",
+    "pricePln": 62.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/anna-de-codorniu-blanc-de-blancs"
+  },
+  {
+    "id": 34,
+    "category": "white",
+    "name": "Cava Brut, Cuvée Clasico Organic, Codorniu",
+    "pricePln": 46.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cava-brut-cuvee-clasico-organic-codorniu"
+  },
+  {
+    "id": 35,
+    "category": "white",
+    "name": "Chardonnay Oak, Austo",
+    "pricePln": 49.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-oak-austo"
+  },
+  {
+    "id": 36,
+    "category": "white",
+    "name": "Verdejo, Valdubón",
+    "pricePln": 49.99,
+    "grape": "Verdejo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/valdubon-verdejo-do-rueda"
+  },
+  {
+    "id": 37,
+    "category": "white",
+    "name": "Cava Brut, Selección Montesquius",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cava-brut-seleccion-montesquius"
+  },
+  {
+    "id": 38,
+    "category": "white",
+    "name": "Primus, Winnica Notabene",
+    "pricePln": 89.99,
+    "grape": "wieloszczepowe",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primus-winnica-notabene"
+  },
+  {
+    "id": 39,
+    "category": "white",
+    "name": "Neri, Winnica Notabene",
+    "pricePln": 99.99,
+    "grape": "wieloszczepowe",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/neri-winnica-notabene"
+  },
+  {
+    "id": 40,
+    "category": "white",
+    "name": "Priorat Blanc, Morlanda",
+    "pricePln": 79.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/priorat-blanc-morlanda"
+  },
+  {
+    "id": 41,
+    "category": "white",
+    "name": "Vynas Trapiche Reserve Chardonnay",
+    "pricePln": 46.99,
+    "grape": "Chardonnay",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vynas-trapiche-reserve-chardonnay"
+  },
+  {
+    "id": 42,
+    "category": "white",
+    "name": "Prosecco Extra Dry, Torresella",
+    "pricePln": 52.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/torresella-prosecco-extra-dry"
+  },
+  {
+    "id": 43,
+    "category": "white",
+    "name": "DS Prosecco Brut",
+    "pricePln": 89.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-prosecco-brut"
+  },
+  {
+    "id": 44,
+    "category": "white",
+    "name": "Alvarinho Reserva, Fiuza",
+    "pricePln": 39.99,
+    "grape": "Alvarinho",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/fiuza-alvarinho"
+  },
+  {
+    "id": 45,
+    "category": "white",
+    "name": "DS Blanc de Blancs",
+    "pricePln": 78.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-blanc-de-blancs"
+  },
+  {
+    "id": 46,
+    "category": "white",
+    "name": "Chardonnay “Diesse”, De Stefani",
+    "pricePln": 78.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-chardonnay"
+  },
+  {
+    "id": 47,
+    "category": "white",
+    "name": "Fiuza 3 Castas White Arinto, Chardonnay",
+    "pricePln": 34.99,
+    "grape": "Arinto",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/fiuza-3-castas-white-arinto-chardonnay"
+  },
+  {
+    "id": 48,
+    "category": "white",
+    "name": "DS Sauvignon Blanc",
+    "pricePln": 78.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-sauvignon-blanc"
+  },
+  {
+    "id": 49,
+    "category": "white",
+    "name": "Pinot Grigio “The Lady”, Ferro 13",
+    "pricePln": 72.99,
+    "grape": "Pinot Grigio",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/the-lady"
+  },
+  {
+    "id": 50,
+    "category": "white",
+    "name": "Pinot Grigio “Diesse”, De Stefani",
+    "pricePln": 78.99,
+    "grape": "Pinot Grigio",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-pinot-grigio"
+  },
+  {
+    "id": 51,
+    "category": "white",
+    "name": "Montresor Soave DOP Classico",
+    "pricePln": 99.99,
+    "grape": "Garganega",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/montresor-soave-dop-classico"
+  },
+  {
+    "id": 52,
+    "category": "white",
+    "name": "Prosecco “The One”, Ferro 13",
+    "pricePln": 79.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/the-one-glera"
+  },
+  {
+    "id": 53,
+    "category": "white",
+    "name": "Manzoni Bianco, Ornella Bellia",
+    "pricePln": 54.99,
+    "grape": "Pinot Bianco",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ornella-bellia-manzoni-bianco-venezia-doc"
+  },
+  {
+    "id": 54,
+    "category": "white",
+    "name": "Ornella Bellia Chardonnay Trevenezie IGT",
+    "pricePln": 42.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ornella-bellia-chardonnay-trevenezie-igt"
+  },
+  {
+    "id": 55,
+    "category": "white",
+    "name": "Casa Ferreirinha Vinha Grande Branco",
+    "pricePln": 76.99,
+    "grape": "Gouveio i Arinto",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/casa-ferreirinha-vinha-grande-branco"
+  },
+  {
+    "id": 56,
+    "category": "white",
+    "name": "Jacob's Creek Chardonnay Pinot Noir",
+    "pricePln": 38.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/jacob-s-creek-chardonnay-pinot-noir"
+  },
+  {
+    "id": 57,
+    "category": "white",
+    "name": "Salcuta Feteasca Alba",
+    "pricePln": 34.99,
+    "grape": "",
+    "country": "Mołdawia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/salcuta-feteasca-alba"
+  },
+  {
+    "id": 58,
+    "category": "white",
+    "name": "Sauvignon Blanc “Sabat”, Winnica Celtica",
+    "pricePln": 99.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-sabat-winnica-celtica"
+  },
+  {
+    "id": 59,
+    "category": "white",
+    "name": "Chardonnay, Star 3 l",
+    "pricePln": 69.99,
+    "grape": "Chardonnay",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-star"
+  },
+  {
+    "id": 60,
+    "category": "white",
+    "name": "Cava Brut, Campo Viejo",
+    "pricePln": 43.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cava-brut-campo-viejo"
+  },
+  {
+    "id": 61,
+    "category": "white",
+    "name": "Champagne Brut Blanc de Blancs Grand Cru, Alfred Gratien",
+    "pricePln": 299.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/champagne-brut-blanc-de-blancs-grand-cru-alfred-gratien"
+  },
+  {
+    "id": 62,
+    "category": "white",
+    "name": "Champagne Brut “Cuvee Paradis”, Alfred Gratien",
+    "pricePln": 399.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/champagne-brut-cuvee-paradis-alfred-gratien"
+  },
+  {
+    "id": 63,
+    "category": "white",
+    "name": "Susana Sempre Blanco",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/susana-sempre-blanc"
+  },
+  {
+    "id": 64,
+    "category": "white",
+    "name": "Torrontés “Acordeón”, Finca Ferrer",
+    "pricePln": 65.99,
+    "grape": "Torrontes",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/torrontes-acordeon-finca-ferrer"
+  },
+  {
+    "id": 65,
+    "category": "white",
+    "name": "Pignoletto Frizzante, Galassi",
+    "pricePln": 45.99,
+    "grape": "Pignoletto",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pignoletto-frizzante-galassi"
+  },
+  {
+    "id": 66,
+    "category": "white",
+    "name": "Clama Douro Branco, Mateus & Sequeira Vinhos",
+    "pricePln": 49.99,
+    "grape": "Códega do Larinho",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/calma-douro-branco-mateus-sequeira-vinhos"
+  },
+  {
+    "id": 67,
+    "category": "white",
+    "name": "Pedra da Sé, Casa Santos Lima",
+    "pricePln": 39.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pedra-da-se-casa-santos-lima"
+  },
+  {
+    "id": 68,
+    "category": "white",
+    "name": "Meio Xisto, Vasco Faria",
+    "pricePln": 37.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/meio-xisto-vasco-faria"
+  },
+  {
+    "id": 69,
+    "category": "white",
+    "name": "Sauvignon Blanc, Stony Ocean",
+    "pricePln": 32.99,
+    "grape": "Sauvignon Blanc",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/stony-ocean-marloborough-rpa"
+  },
+  {
+    "id": 70,
+    "category": "white",
+    "name": "Sauvignon Blanc Marlborough, Stony Ocean",
+    "pricePln": 45.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/stony-ocean-marloborough-new-zeland"
+  },
+  {
+    "id": 71,
+    "category": "white",
+    "name": "Chardonnay “Select”, Koblevo",
+    "pricePln": 27.99,
+    "grape": "Chardonnay",
+    "country": "Ukraina",
+    "lidlUrl": "https://winnicalidla.pl/produkt/koblevo-select-chardonay"
+  },
+  {
+    "id": 72,
+    "category": "white",
+    "name": "Chardonnay “70”, Cantine Falcone",
+    "pricePln": 42.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-70-cantine-falcone"
+  },
+  {
+    "id": 73,
+    "category": "white",
+    "name": "Roero Arneis “Anterisio”, Cascina Chicco",
+    "pricePln": 119.99,
+    "grape": "Arneis",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/roero-arneis-anterisio-cascina-chicco"
+  },
+  {
+    "id": 74,
+    "category": "white",
+    "name": "Semillon-Sauvignon Blanc, Turtle Dreaming",
+    "pricePln": 54.99,
+    "grape": "Semillon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/turtle-deaming-semillon-sauvignon-blanc"
+  },
+  {
+    "id": 75,
+    "category": "white",
+    "name": "Sauvignon “Terroir Littoral”, Fortant",
+    "pricePln": 59.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/fortant-sauvignon-blanc"
+  },
+  {
+    "id": 76,
+    "category": "white",
+    "name": "Cabernet Sauvignon Blanc de Noir “242”, Kvint",
+    "pricePln": 38.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Mołdawia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-blanc-de-noir-242-kvint"
+  },
+  {
+    "id": 77,
+    "category": "white",
+    "name": "Garganega, Cantina di Negrar",
+    "pricePln": 64.99,
+    "grape": "Garganega",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/garganega-cantina-di-negrar"
+  },
+  {
+    "id": 78,
+    "category": "white",
+    "name": "Pecorino, Passiamo",
+    "pricePln": 45.99,
+    "grape": "Pecorino",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pecorino-passiamo"
+  },
+  {
+    "id": 79,
+    "category": "white",
+    "name": "Single Vineyard Chardonnay “5”, Cono Sur",
+    "pricePln": 79.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/single-vineyard-chardonnay-5-cono-sur"
+  },
+  {
+    "id": 80,
+    "category": "white",
+    "name": "Single Vineyard Riesling “N. 23”, Cono Sur",
+    "pricePln": 77.99,
+    "grape": "Riesling",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/single-vineyard-riesling-23-cono-sur"
+  },
+  {
+    "id": 81,
+    "category": "white",
+    "name": "Vollì Extra Dry 5,5",
+    "pricePln": 54.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/volli-extra-dry-5-5"
+  },
+  {
+    "id": 82,
+    "category": "white",
+    "name": "Pinot Grigio Bag in Box, Poggio Fiorito 3 l",
+    "pricePln": 99.99,
+    "grape": "Pinot Grigio",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinot-grigio-poggio-fiorito"
+  },
+  {
+    "id": 83,
+    "category": "white",
+    "name": "Roero Arneis “Ghita\", Borgo Lame",
+    "pricePln": 64.99,
+    "grape": "Arneis",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/roero-arneis-ghita-borgo-lame"
+  },
+  {
+    "id": 84,
+    "category": "white",
+    "name": "Sauvignon Blanc, Yealands",
+    "pricePln": 49.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/yealands-sauvignon-blanc"
+  },
+  {
+    "id": 85,
+    "category": "white",
+    "name": "Henners Brut NV",
+    "pricePln": 259.99,
+    "grape": "Chardonnay",
+    "country": "Wielka Brytania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/henners-sparkling-brut"
+  },
+  {
+    "id": 86,
+    "category": "white",
+    "name": "Pinot Grigio, Mezzacorona",
+    "pricePln": 40.99,
+    "grape": "Pinot Grigio",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-clasici-pinot-grigio-trentino"
+  },
+  {
+    "id": 87,
+    "category": "white",
+    "name": "Müller-Thurgau, Mezzacorona",
+    "pricePln": 42.99,
+    "grape": "Müller-Thurgau",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-clasici-muller-thurgau-trentino"
+  },
+  {
+    "id": 88,
+    "category": "white",
+    "name": "Chardonnay, Mezzacorona",
+    "pricePln": 40.99,
+    "grape": "Chardonnay",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-clasici-chardonnay-trentino"
+  },
+  {
+    "id": 89,
+    "category": "white",
+    "name": "Mezzacorona 9 Pinot Grigio Vigneti delle Dolomiti",
+    "pricePln": 44.99,
+    "grape": "Pinot Grigio",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-9-pinot-grigio-vigneti-delle-dolomiti"
+  },
+  {
+    "id": 90,
+    "category": "white",
+    "name": "Champagne Dom Perignon Blanc",
+    "pricePln": 1199.99,
+    "grape": "Pinot Noir I Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/dom-perignon-blanc"
+  },
+  {
+    "id": 91,
+    "category": "white",
+    "name": "Cava Brut Reserva, Vilarnau",
+    "pricePln": 39.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cava-brut-reserva-vilarnau"
+  },
+  {
+    "id": 92,
+    "category": "white",
+    "name": "9 Lives Riesling Reserve, San Pedro",
+    "pricePln": 38.99,
+    "grape": "Riesling",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/9-lives-riesling-reserve-san-pedro"
+  },
+  {
+    "id": 93,
+    "category": "white",
+    "name": "Chardonnay, Scrubby Rise, Wirra Wirra",
+    "pricePln": 69.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-scrubby-rise-wirra-wirra"
+  },
+  {
+    "id": 94,
+    "category": "white",
+    "name": "Chardonnay Vinifera, Złote Góry, Winnice Charbielin",
+    "pricePln": 89.99,
+    "grape": "Chardonnay",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-vinifera-zlote-gory-winnice-charbielin"
+  },
+  {
+    "id": 95,
+    "category": "white",
+    "name": "Chardonnay “Orquestra”, Felix Solis",
+    "pricePln": 39.99,
+    "grape": "Chardonnay",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-orquestra-felix-solis"
+  },
+  {
+    "id": 96,
+    "category": "white",
+    "name": "Sangre de Toro Blanco",
+    "pricePln": 39.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sangre-de-toro-blanco"
+  },
+  {
+    "id": 97,
+    "category": "white",
+    "name": "Musiak, Winnica Niemczańska",
+    "pricePln": 99.99,
+    "grape": "wieloszczepowe",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/musiak-winnica-niemczanska"
+  },
+  {
+    "id": 98,
+    "category": "white",
+    "name": "Chardonnay “The Howlings”",
+    "pricePln": 49.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-the-howlings"
+  },
+  {
+    "id": 99,
+    "category": "white",
+    "name": "Prosecco Valdobbiadene Brut, Varaschin",
+    "pricePln": 79.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-valdobbiadene-brut-varaschin"
+  },
+  {
+    "id": 100,
+    "category": "white",
+    "name": "Prosecco Asolo Superiore Brut, Borgo",
+    "pricePln": 62.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-asolo-superiore-brut-borgo"
+  },
+  {
+    "id": 101,
+    "category": "white",
+    "name": "Prosecco Valdobbiadene Superiore Brut, Borgo",
+    "pricePln": 69.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-valdobbiadene-superiore-brut-borgo"
+  },
+  {
+    "id": 102,
+    "category": "white",
+    "name": "Prosecco Treviso Extra Dry, Hikkih",
+    "pricePln": 49.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-treviso-extra-dry-hikkih"
+  },
+  {
+    "id": 103,
+    "category": "white",
+    "name": "Sauvignon Blanc, Inthaba",
+    "pricePln": 45.99,
+    "grape": "Sauvignon Blanc",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-inthaba"
+  },
+  {
+    "id": 104,
+    "category": "white",
+    "name": "Insolia-Carricante “Falde”",
+    "pricePln": 54.99,
+    "grape": "Carricante",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/insolia-carricante-falde"
+  },
+  {
+    "id": 105,
+    "category": "white",
+    "name": "Chardonnay - Chenin Blanc - Viognier, Inthaba",
+    "pricePln": 45.99,
+    "grape": "Chardonnay",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-chenin-blanc-viognier-inthaba"
+  },
+  {
+    "id": 106,
+    "category": "white",
+    "name": "Mâcon-Villages „Les Burdines”, Collin Bourisset",
+    "pricePln": 65.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/macon-villages-les-burdines-collin-bourisset"
+  },
+  {
+    "id": 107,
+    "category": "white",
+    "name": "Roero Arneis",
+    "pricePln": 44.99,
+    "grape": "Arneis",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/roero-arneis"
+  },
+  {
+    "id": 108,
+    "category": "white",
+    "name": "Chenin Blanc, Dasch Bosch",
+    "pricePln": 69.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chenin-blanc-dasch-bosch"
+  },
+  {
+    "id": 109,
+    "category": "white",
+    "name": "Lugana, Corte Allodola",
+    "pricePln": 56.99,
+    "grape": "Turbiana",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/lugana-corte-allodola"
+  },
+  {
+    "id": 110,
+    "category": "white",
+    "name": "Sauvignon Blanc „M” Markus Molitor",
+    "pricePln": 44.79,
+    "grape": "Sauvignon Blanc",
+    "country": "Niemcy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-m-markus-molitor"
+  },
+  {
+    "id": 111,
+    "category": "white",
+    "name": "Godello, Bodegas Vionta",
+    "pricePln": 69.99,
+    "grape": "Godello",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/godello-bodegas-vionta"
+  },
+  {
+    "id": 112,
+    "category": "white",
+    "name": "Albariño, Bodegas Vionta",
+    "pricePln": 69.99,
+    "grape": "Albariño",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/albari-o-bodegas-vionta"
+  },
+  {
+    "id": 113,
+    "category": "white",
+    "name": "Prosecco Extra Dry Perlino",
+    "pricePln": 46.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-extra-dry-perlino"
+  },
+  {
+    "id": 114,
+    "category": "white",
+    "name": "Rioja Blanco Fermentado en Barrica, Orube",
+    "pricePln": 65.99,
+    "grape": "Viura",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-blanco-fermentado-en-barrica-orube"
+  },
+  {
+    "id": 115,
+    "category": "white",
+    "name": "Chardonnay, Ultra, Kaiken",
+    "pricePln": 69.99,
+    "grape": "Chardonnay",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-ultra-kaiken"
+  },
+  {
+    "id": 116,
+    "category": "white",
+    "name": "Sauvignon Blanc, Semillón “Estate”, Kaiken",
+    "pricePln": 45.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-semillon-estate-kaiken"
+  },
+  {
+    "id": 117,
+    "category": "white",
+    "name": "Müller-Thurgau “Bodzilla\"",
+    "pricePln": 25.99,
+    "grape": "Müller-Thurgau",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/muller-thurgau-bodzilla"
+  },
+  {
+    "id": 118,
+    "category": "white",
+    "name": "Prosecco Brut “Cuvee 1821”, Zonin",
+    "pricePln": 39.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-brut-cuvee-1821-zonin"
+  },
+  {
+    "id": 119,
+    "category": "white",
+    "name": "Chardonnay, Pareto's Estate",
+    "pricePln": 76.99,
+    "grape": "Chardonnay",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-pareto-s-estate"
+  },
+  {
+    "id": 120,
+    "category": "white",
+    "name": "Chardonnay, Monterey, District 7",
+    "pricePln": 76.99,
+    "grape": "Chardonnay",
+    "country": "Stany Zjednoczone",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-monterey-district-7"
+  },
+  {
+    "id": 121,
+    "category": "white",
+    "name": "Chenin Blanc, Lutzville Vineyards",
+    "pricePln": 44.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chenin-blanc-lutzville-vineyards"
+  },
+  {
+    "id": 122,
+    "category": "white",
+    "name": "Verdejo, Portia",
+    "pricePln": 62.99,
+    "grape": "Verdejo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/verdejo-portia"
+  },
+  {
+    "id": 123,
+    "category": "white",
+    "name": "Pinot Grigio, Santa Margherita",
+    "pricePln": 89.99,
+    "grape": "",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinot-grigio-santa-margherita"
+  },
+  {
+    "id": 124,
+    "category": "white",
+    "name": "Chardonnay Reserva, Montes",
+    "pricePln": 49.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-reserva-montes"
+  },
+  {
+    "id": 125,
+    "category": "white",
+    "name": "Pinot Bianco, La Viarte",
+    "pricePln": 109.99,
+    "grape": "Pinot Blanc",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinot-bianco-la-viarte"
+  },
+  {
+    "id": 126,
+    "category": "white",
+    "name": "Bornos, Palacio de Bornos",
+    "pricePln": 69.99,
+    "grape": "Verdejo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bornos-palacio-de-bornos"
+  },
+  {
+    "id": 127,
+    "category": "white",
+    "name": "La Caprichosa, Palacio de Bornos",
+    "pricePln": 89.99,
+    "grape": "Verdejo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/la-caprichosa-palacio-de-bornos"
+  },
+  {
+    "id": 128,
+    "category": "white",
+    "name": "Riesling Extra Dry, Winnica Niemczańska",
+    "pricePln": 119.99,
+    "grape": "Riesling",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/riesling-extra-dry-winnica-niemczanska"
+  },
+  {
+    "id": 129,
+    "category": "white",
+    "name": "Chenin Blanc Signature Collection, Spier 13,5%",
+    "pricePln": 49.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chenin-blanc-signature-collection-spier"
+  },
+  {
+    "id": 130,
+    "category": "white",
+    "name": "Chardonay Reserva, Santa Alicia",
+    "pricePln": 36.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonay-reserva-santa-alicia"
+  },
+  {
+    "id": 131,
+    "category": "white",
+    "name": "Chardonnay Gran Reserva Castillo de Molina, San Pedro",
+    "pricePln": 49.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-gran-reserva-castillo-de-molina-san-pedro"
+  },
+  {
+    "id": 132,
+    "category": "white",
+    "name": "Riesling, American Wings",
+    "pricePln": 39.99,
+    "grape": "Riesling",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/riesling-american-wings"
+  },
+  {
+    "id": 133,
+    "category": "white",
+    "name": "Chard, 19 Crimes",
+    "pricePln": 59.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-19-crimes"
+  },
+  {
+    "id": 134,
+    "category": "white",
+    "name": "Sauvignon Blanc Reserva, Montes",
+    "pricePln": 49.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-reserva-montes"
+  },
+  {
+    "id": 135,
+    "category": "white",
+    "name": "Alvarinho Reserva, Oceanus",
+    "pricePln": 52.99,
+    "grape": "Alvarinho",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/alvarinho-reserva-oceanus"
+  },
+  {
+    "id": 136,
+    "category": "white",
+    "name": "Bobal Blanco, Vicente Gandia",
+    "pricePln": 69.99,
+    "grape": "Bobal",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bobal-blanco-vicente-gandia-0-75l-12"
+  },
+  {
+    "id": 137,
+    "category": "white",
+    "name": "Gavi del Comune di Gavi, Le Clivie",
+    "pricePln": 79.99,
+    "grape": "Cortese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/gavi-del-comune-di-gavi-le-clivie-0-75l-12-5"
+  },
+  {
+    "id": 138,
+    "category": "white",
+    "name": "Champagne Brut Royal, Pommery",
+    "pricePln": 239.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pommery-brut-royal-0-75l-12-5"
+  },
+  {
+    "id": 139,
+    "category": "white",
+    "name": "Chardonnay, Montes Alpha",
+    "pricePln": 79.99,
+    "grape": "Chardonnay",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-montes-alpha"
+  },
+  {
+    "id": 140,
+    "category": "white",
+    "name": "Sauvignon Blanc, Matua",
+    "pricePln": 79.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-matua"
+  },
+  {
+    "id": 141,
+    "category": "white",
+    "name": "Chardonnay BIN 65, Lindemans",
+    "pricePln": 38.99,
+    "grape": "Chardonnay",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-bin-65-lindemans"
+  },
+  {
+    "id": 142,
+    "category": "white",
+    "name": "Chardonnay, Golden Kaan",
+    "pricePln": 35.99,
+    "grape": "Chardonnay",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-golden-kaan"
+  },
+  {
+    "id": 143,
+    "category": "white",
+    "name": "Sauvignon Blanc, Golden Kaan",
+    "pricePln": 35.99,
+    "grape": "Sauvignon Blanc",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-golden-kaan"
+  },
+  {
+    "id": 144,
+    "category": "white",
+    "name": "Sauvignon Blanc, 9 Lives Reserve, Gato Negro",
+    "pricePln": 29.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-9-lives-reserve-gato-negro"
+  },
+  {
+    "id": 145,
+    "category": "white",
+    "name": "Petit Chablis",
+    "pricePln": 79.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/petit-chablis"
+  },
+  {
+    "id": 146,
+    "category": "white",
+    "name": "Cava Gran Cuvee “Elyssia”, Freixenet",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/freixenet-elyssia-cava-gran-cuvee-12-a"
+  },
+  {
+    "id": 147,
+    "category": "white",
+    "name": "Prosecco Treviso Extra Dry, Maschio 11%",
+    "pricePln": 36.79,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-treviso-extra-dry-maschio-0-75l-11"
+  },
+  {
+    "id": 148,
+    "category": "white",
+    "name": "Prosecco Superiore Conegliano Extra Dry, Maschio 11%",
+    "pricePln": 59.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-superiore-conegliano-extra-dry-maschio-0-75l-11"
+  },
+  {
+    "id": 149,
+    "category": "white",
+    "name": "Sauvignon Blanc, Squeailing Pig",
+    "pricePln": 64.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-squeailing-pig"
+  },
+  {
+    "id": 150,
+    "category": "white",
+    "name": "Chardonnay „3055” Jean Leon",
+    "pricePln": 79.99,
+    "grape": "Chardonnay",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-3055-jean-leon-0-75l-13"
+  },
+  {
+    "id": 151,
+    "category": "white",
+    "name": "Riesling Brut, Deidesheimer Weinmanufaktur",
+    "pricePln": 44.99,
+    "grape": "Riesling",
+    "country": "Niemcy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/riesling-brut-deidesheimer-weinmanufaktur-0-75l-12"
+  },
+  {
+    "id": 152,
+    "category": "white",
+    "name": "Chardonnay Barrique, Winnica Niemczańska",
+    "pricePln": 99.99,
+    "grape": "",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/winnica-niemczanska-chardonnay-barrique-0-75l-13"
+  },
+  {
+    "id": 153,
+    "category": "white",
+    "name": "Chardonnay, Pócz",
+    "pricePln": 32.99,
+    "grape": "Chardonnay",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/kokas-hegyi-chardonnay-pocz-balaton"
+  },
+  {
+    "id": 154,
+    "category": "white",
+    "name": "Chardonnay “Ikon”",
+    "pricePln": 32.99,
+    "grape": "Chardonnay",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chardonnay-ikon-balaton-0-75l-12-5"
+  },
+  {
+    "id": 155,
+    "category": "white",
+    "name": "Mâcon Lugny, Serpolet, Collin Bourisset",
+    "pricePln": 59.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/macon-lugny-serpolet-collin-bourisset"
+  },
+  {
+    "id": 156,
+    "category": "white",
+    "name": "Chablis",
+    "pricePln": 109.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chablis"
+  },
+  {
+    "id": 157,
+    "category": "white",
+    "name": "Sauvignon Blanc, Haraszthy",
+    "pricePln": 37.99,
+    "grape": "Sauvignon Blanc",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/sauvignon-blanc-haraszty-0-75l-13"
+  },
+  {
+    "id": 158,
+    "category": "white",
+    "name": "Grand Brut Champagne, Perrier-Jouët",
+    "pricePln": 259.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/perrier-jouet-grand-brut-szampan"
+  },
+  {
+    "id": 159,
+    "category": "white",
+    "name": "Rioja Viura Blanco, BERONIA",
+    "pricePln": 45.99,
+    "grape": "Viura",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-viura-blanco-beronia"
+  },
+  {
+    "id": 160,
+    "category": "white",
+    "name": "Moet & Chandon Champagne Brut Imperial",
+    "pricePln": 199.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/moet-chandon-champagne-brut-imperial"
+  },
+  {
+    "id": 161,
+    "category": "white",
+    "name": "Piper Heidsieck Champagne Brut Sleeve",
+    "pricePln": 199.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/szampan-piper-heidsieck-cuvee-brut-sleeve"
+  },
+  {
+    "id": 162,
+    "category": "red",
+    "name": "Kakhuri Gvinis Marani Mukuzani",
+    "pricePln": 49.99,
+    "grape": "Saperavi",
+    "country": "Gruzja",
+    "lidlUrl": "https://winnicalidla.pl/catalog/product/view/id/5871/s/kakhuri-gvinis-marani-mukuzani/category/582/"
+  },
+  {
+    "id": 163,
+    "category": "red",
+    "name": "Jacob's Creek Shiraz, Cabernet Sauvignon",
+    "pricePln": 31.99,
+    "grape": "Shiraz Cabernet Sauvignon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/jacob-s-creek-shiraz-cabernet-sauvignon"
+  },
+  {
+    "id": 164,
+    "category": "red",
+    "name": "Campo Viejo ,Tempranillo",
+    "pricePln": 36.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/tempranillo-campo-viejo"
+  },
+  {
+    "id": 165,
+    "category": "red",
+    "name": "Euphoria Red, Winnica Witaj Słońce",
+    "pricePln": 89.99,
+    "grape": "Cabernet Cortis",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/euphoria-red-winnica-witaj-slonce"
+  },
+  {
+    "id": 166,
+    "category": "red",
+    "name": "Antonini Montepulciano D'Abruzzo Colline",
+    "pricePln": 76.99,
+    "grape": "",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ancaria-p-121-tenuta-antonini"
+  },
+  {
+    "id": 167,
+    "category": "red",
+    "name": "24 Carati Rosso",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/24-carati-tenuta-antonini"
+  },
+  {
+    "id": 168,
+    "category": "red",
+    "name": "Lacrime Primitivo di Manduria Riserva",
+    "pricePln": 64.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/lacrime-primitivo-di-manduria-riserva"
+  },
+  {
+    "id": 169,
+    "category": "red",
+    "name": "Lacrime Primitivo di Manduria",
+    "pricePln": 59.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/lacrime-primitivo-di-manduria"
+  },
+  {
+    "id": 170,
+    "category": "red",
+    "name": "Enigma Sangiovese Rubicone Apassimento",
+    "pricePln": 79.99,
+    "grape": "Sangiovese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/enigma-biscardo"
+  },
+  {
+    "id": 171,
+    "category": "red",
+    "name": "Faustino VII Garnacha",
+    "pricePln": 34.99,
+    "grape": "Garnacha",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-vii-garnacha-13-5-750ml"
+  },
+  {
+    "id": 172,
+    "category": "red",
+    "name": "Faustino VII Cabernet Sauvignon",
+    "pricePln": 34.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-vii-cabernet-sauvignon-14-750ml"
+  },
+  {
+    "id": 173,
+    "category": "red",
+    "name": "Faustino Rioja Crianza",
+    "pricePln": 59.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-crianza-14-750ml"
+  },
+  {
+    "id": 174,
+    "category": "red",
+    "name": "Zonin Valpolicella Ripasso Superiore",
+    "pricePln": 89.99,
+    "grape": "Corvina",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zonin-valpolicella-ripasso-doc-superiore14-750ml"
+  },
+  {
+    "id": 175,
+    "category": "red",
+    "name": "Zonin Primitivo di Manduria",
+    "pricePln": 58.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zonin-primitivo-di-manduria-doc-14-5-750ml"
+  },
+  {
+    "id": 176,
+    "category": "red",
+    "name": "Zonin Amarone Della Valpolicella",
+    "pricePln": 189.99,
+    "grape": "Corvina",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zonin-amarone-della-valpolicella-docg-15-5-750ml"
+  },
+  {
+    "id": 177,
+    "category": "red",
+    "name": "Caos Terre d’Abruzzo Rosso, Citra",
+    "pricePln": 37.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/caos-rosso-terre-d-abruzzo-igt-but-750-ml-alk-12-5-czerwone-polwytrawne-italia"
+  },
+  {
+    "id": 178,
+    "category": "red",
+    "name": "Złote Góry Kolekcja Vinifera Pinot Noir",
+    "pricePln": 89.99,
+    "grape": "Pinot Noir",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zlote-gory-kolekcja-vinifera-pinot-noir"
+  },
+  {
+    "id": 179,
+    "category": "red",
+    "name": "Saint Laurent “Etos”, Winnica Warto",
+    "pricePln": 94.99,
+    "grape": "Saint Laurent",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/saint-laurent-etos-winnica-warto"
+  },
+  {
+    "id": 180,
+    "category": "red",
+    "name": "Karneol, Winnica Senator",
+    "pricePln": 79.99,
+    "grape": "Reberger",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/karneol"
+  },
+  {
+    "id": 181,
+    "category": "red",
+    "name": "Amarone della Valpolicella, Montresor",
+    "pricePln": 199.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/amarone-della-valpolicella-montresor"
+  },
+  {
+    "id": 182,
+    "category": "red",
+    "name": "Valpolicella Ripasso Superiore, Crosara, Montresor",
+    "pricePln": 99.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/valpolicella-ripasso-superiore-crosara-montresor"
+  },
+  {
+    "id": 183,
+    "category": "red",
+    "name": "Cloudy Bay Pinot Noir 2022",
+    "pricePln": 209.99,
+    "grape": "Pinot Noir",
+    "country": "Nowa Zelandia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cloudy-bay-pinot-noir-2022"
+  },
+  {
+    "id": 184,
+    "category": "red",
+    "name": "Montes Alpha Malbec",
+    "pricePln": 79.99,
+    "grape": "Malbec",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-alpha-montes"
+  },
+  {
+    "id": 185,
+    "category": "red",
+    "name": "Merlot, Ultra, Kaiken",
+    "pricePln": 72.99,
+    "grape": "Merlot",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-ultra-kaiken"
+  },
+  {
+    "id": 186,
+    "category": "red",
+    "name": "Carménère, Marques de Casa Concha",
+    "pricePln": 72.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/carmenere-marques-de-casa-concha"
+  },
+  {
+    "id": 187,
+    "category": "red",
+    "name": "Rioja Reserva, Altos Ibéricos, Torres",
+    "pricePln": 72.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-reserva-altos-ibericos-torres"
+  },
+  {
+    "id": 188,
+    "category": "red",
+    "name": "Rioja Reserva, Edición Centenario, Viña Pomal",
+    "pricePln": 64.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-reserva-edicion-centenario-vina-pomal"
+  },
+  {
+    "id": 189,
+    "category": "red",
+    "name": "Petite Syrah, Legendary Badge, Buena Vista",
+    "pricePln": 74.99,
+    "grape": "Petite Syrah",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/petite-syrah-legendary-badge-buena-vista"
+  },
+  {
+    "id": 190,
+    "category": "red",
+    "name": "Primitivo di Manduria, Tavros",
+    "pricePln": 89.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primitivo-di-manduria-tavros"
+  },
+  {
+    "id": 191,
+    "category": "red",
+    "name": "Zinfandel Double American Oak, Chunky",
+    "pricePln": 42.99,
+    "grape": "Zinfandel",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zinfandel-double-american-oak-chunky"
+  },
+  {
+    "id": 192,
+    "category": "red",
+    "name": "Barbera d’Alba, Fabio Oberto",
+    "pricePln": 69.99,
+    "grape": "Barbera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/barbera-d-alba-fabio-oberto"
+  },
+  {
+    "id": 193,
+    "category": "red",
+    "name": "Classique Rouge, Château Isolette",
+    "pricePln": 42.99,
+    "grape": "Grenache",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/classique-rouge-chateau-isolette"
+  },
+  {
+    "id": 194,
+    "category": "red",
+    "name": "Cuvée 77, Château Isolette",
+    "pricePln": 32.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cuvee-77-chateau-isolette"
+  },
+  {
+    "id": 195,
+    "category": "red",
+    "name": "Tempranillo, Solar Viejo",
+    "pricePln": 59.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/tempranillo-solar-viejo"
+  },
+  {
+    "id": 196,
+    "category": "red",
+    "name": "Rioja Crianza, Solar Viejo",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-crianza-solar-viejo"
+  },
+  {
+    "id": 197,
+    "category": "red",
+    "name": "Hipster Negroamaro",
+    "pricePln": 62.99,
+    "grape": "Negroamaro",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/hipster-negroamaro"
+  },
+  {
+    "id": 198,
+    "category": "red",
+    "name": "DS Cabernet Sauvignon",
+    "pricePln": 84.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-cabernet-sauvignon"
+  },
+  {
+    "id": 199,
+    "category": "red",
+    "name": "Vento Di Mare Syrah",
+    "pricePln": 42.99,
+    "grape": "",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vento-di-mare-syrah"
+  },
+  {
+    "id": 200,
+    "category": "red",
+    "name": "Fiuza 3 Castas Touriga Nacional Syrah",
+    "pricePln": 34.99,
+    "grape": "Touriga Nacional",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/fiuza-3-castas-touriga-nacional-syrah"
+  },
+  {
+    "id": 201,
+    "category": "red",
+    "name": "DS Merlot",
+    "pricePln": 84.99,
+    "grape": "Merlot",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-merlot"
+  },
+  {
+    "id": 202,
+    "category": "red",
+    "name": "Vento Di Mare Nero d’Avola",
+    "pricePln": 42.99,
+    "grape": "Nero d’Avola",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vento-di-mare-nero-d-avola"
+  },
+  {
+    "id": 203,
+    "category": "red",
+    "name": "DS Raboso Pavese",
+    "pricePln": 82.99,
+    "grape": "Raboso",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-raboso-pavese"
+  },
+  {
+    "id": 204,
+    "category": "red",
+    "name": "Hacker Sangiovese",
+    "pricePln": 74.99,
+    "grape": "Sangiovese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/hacker-sangiovese"
+  },
+  {
+    "id": 205,
+    "category": "red",
+    "name": "Bardolino DOP “Le Banche di San Lorenzo”",
+    "pricePln": 56.99,
+    "grape": "Corvina",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bardolino-dop-le-banche-di-san-lorenzo"
+  },
+  {
+    "id": 206,
+    "category": "red",
+    "name": "Ornella Bellia Carménère Venezia DOC",
+    "pricePln": 58.99,
+    "grape": "Carménère",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ornella-bellia-carmenere-venezia-doc"
+  },
+  {
+    "id": 207,
+    "category": "red",
+    "name": "Ornella Bellia Cabernet Franc Trevenezie IGT",
+    "pricePln": 42.99,
+    "grape": "Cabernet Franc",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ornella-bellia-cabernet-franc-trevenezie-igt"
+  },
+  {
+    "id": 208,
+    "category": "red",
+    "name": "Casa Ferreirinha Papa Figos Tinto",
+    "pricePln": 49.99,
+    "grape": "Tinta Barroca",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/casa-ferreirinha-papa-figos-tinto"
+  },
+  {
+    "id": 209,
+    "category": "red",
+    "name": "Casa Ferreirinha Castas Escondidaso",
+    "pricePln": 169.99,
+    "grape": "Tinta Amarela",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/casa-ferreirinha-castas-escondidaso"
+  },
+  {
+    "id": 210,
+    "category": "red",
+    "name": "Salcuta Feteasca Neagra",
+    "pricePln": 34.99,
+    "grape": "",
+    "country": "Mołdawia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/salcuta-feteasca-neagra"
+  },
+  {
+    "id": 211,
+    "category": "red",
+    "name": "Regent “Sabat”, Winnica Celtica",
+    "pricePln": 99.99,
+    "grape": "Regent",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/regent-sabat-winnica-celtica"
+  },
+  {
+    "id": 212,
+    "category": "red",
+    "name": "Regent, Winnica Saint Vincent",
+    "pricePln": 69.99,
+    "grape": "Regent",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/regent-saint-vincent"
+  },
+  {
+    "id": 213,
+    "category": "red",
+    "name": "Rioja Gran Reserva, Campo Viejo",
+    "pricePln": 66.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-gran-reserva-campo-viejo"
+  },
+  {
+    "id": 214,
+    "category": "red",
+    "name": "Rioja Reserva, Campo Viejo",
+    "pricePln": 56.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-reserva-campo-viejo"
+  },
+  {
+    "id": 215,
+    "category": "red",
+    "name": "Tempranillo, Valdubón",
+    "pricePln": 59.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ribera-del-duero-reserva-valdubon"
+  },
+  {
+    "id": 216,
+    "category": "red",
+    "name": "Ribera del Duero Crianza, Valdubón",
+    "pricePln": 72.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ribera-del-duero-crianza-valdubon"
+  },
+  {
+    "id": 217,
+    "category": "red",
+    "name": "Vi de Guarda, Mas de Subira",
+    "pricePln": 72.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/priorat-crianca-mas-de-subira"
+  },
+  {
+    "id": 218,
+    "category": "red",
+    "name": "Rioja Crianza, Orube",
+    "pricePln": 65.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-crianza-orube"
+  },
+  {
+    "id": 219,
+    "category": "red",
+    "name": "Rioja Garnacha, Orube",
+    "pricePln": 65.99,
+    "grape": "Grenache",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-garnacha-orube"
+  },
+  {
+    "id": 220,
+    "category": "red",
+    "name": "Susana Sempre Tinto",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/susana-sempre-roble"
+  },
+  {
+    "id": 221,
+    "category": "red",
+    "name": "Cadão Douro Tinto, Mateus & Sequeira",
+    "pricePln": 56.99,
+    "grape": "Sousão",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cad-o-douro-tinto-mateus-sequeira"
+  },
+  {
+    "id": 222,
+    "category": "red",
+    "name": "Clama Douro Tinto, Mateus & Sequeira",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/clama-douro-tinto-mateus-sequeira"
+  },
+  {
+    "id": 223,
+    "category": "red",
+    "name": "Vinha Morena, Herdade Canal Cavena",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vinha-morena-herdade-canal-cavena"
+  },
+  {
+    "id": 224,
+    "category": "red",
+    "name": "Touriga Nacional, Quinta da Plansel",
+    "pricePln": 62.99,
+    "grape": "Touriga Nacional",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/touriga-nacional-quinta-da-plansel"
+  },
+  {
+    "id": 225,
+    "category": "red",
+    "name": "Vale Barqueiros Tinto",
+    "pricePln": 56.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vale-barqueiros-tinto"
+  },
+  {
+    "id": 226,
+    "category": "red",
+    "name": "La Terre, Katarzyna",
+    "pricePln": 69.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Bułgaria",
+    "lidlUrl": "https://winnicalidla.pl/produkt/la-terre"
+  },
+  {
+    "id": 227,
+    "category": "red",
+    "name": "Le Voyage, Katarzyna",
+    "pricePln": 62.99,
+    "grape": "Cabernet Franc",
+    "country": "Bułgaria",
+    "lidlUrl": "https://winnicalidla.pl/produkt/le-voyage-cabernet-franc-syrah"
+  },
+  {
+    "id": 228,
+    "category": "red",
+    "name": "Le Rouge, Katarzyna",
+    "pricePln": 54.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Bułgaria",
+    "lidlUrl": "https://winnicalidla.pl/produkt/le-rouge"
+  },
+  {
+    "id": 229,
+    "category": "red",
+    "name": "Cabernet “Select”, Koblevo",
+    "pricePln": 27.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Ukraina",
+    "lidlUrl": "https://winnicalidla.pl/produkt/koblevo-select-cebernet"
+  },
+  {
+    "id": 230,
+    "category": "red",
+    "name": "Merlot “Select”, Koblevo",
+    "pricePln": 27.99,
+    "grape": "Merlot",
+    "country": "Ukraina",
+    "lidlUrl": "https://winnicalidla.pl/produkt/koblevo-select-merlot"
+  },
+  {
+    "id": 231,
+    "category": "red",
+    "name": "Barolo Ginestra Riserva, Cascina Chicco",
+    "pricePln": 399.99,
+    "grape": "Nebbiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/barolo-ginestra-riserva-cascina-chicco"
+  },
+  {
+    "id": 232,
+    "category": "red",
+    "name": "Barolo “Rocche di Castelletto”, Cascina Chicco",
+    "pricePln": 229.99,
+    "grape": "Nebbiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/barolo-rocche-di-castelletto-cascina-chicco"
+  },
+  {
+    "id": 233,
+    "category": "red",
+    "name": "Capichera, Liànti",
+    "pricePln": 149.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/capichera-lianti"
+  },
+  {
+    "id": 234,
+    "category": "red",
+    "name": "Ciliegiolo “Maestralle”, Fattoria Mantellassi",
+    "pricePln": 69.99,
+    "grape": "Ciliegiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ciliegiolo-maestralle-fattoria-mantellassi"
+  },
+  {
+    "id": 235,
+    "category": "red",
+    "name": "Valpolicella Ripasso, Cantina di Negrar",
+    "pricePln": 129.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/valpolicella-ripasso-cantina-di-negrar"
+  },
+  {
+    "id": 236,
+    "category": "red",
+    "name": "Amarone della Valpolicella Classico, Vivaldi",
+    "pricePln": 189.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/amarone-della-valpolicella-classico-vivaldi"
+  },
+  {
+    "id": 237,
+    "category": "red",
+    "name": "Aglianico Salento “Scarfoglio\", Trullo di Pezza",
+    "pricePln": 99.99,
+    "grape": "Aglianico",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/aglianico-salento-scarfoglio-trullo-di-pezza"
+  },
+  {
+    "id": 238,
+    "category": "red",
+    "name": "Corvina, Cantina di Negrar",
+    "pricePln": 64.99,
+    "grape": "Corvina",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/corvina-cantina-di-negrar"
+  },
+  {
+    "id": 239,
+    "category": "red",
+    "name": "Appassimento, Domini Veneti",
+    "pricePln": 74.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/appassimento-domini-veneti"
+  },
+  {
+    "id": 240,
+    "category": "red",
+    "name": "Barbera d’Asti, Dogliotti",
+    "pricePln": 149.99,
+    "grape": "Barbera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/barbera-d-asti-dogliotti"
+  },
+  {
+    "id": 241,
+    "category": "red",
+    "name": "Chianti Classico “Monsonaccio”, Varramista",
+    "pricePln": 99.99,
+    "grape": "Sangiovese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chianti-classico-monsonaccio-varramista"
+  },
+  {
+    "id": 242,
+    "category": "red",
+    "name": "Negroamaro 70, Cantine Falcone",
+    "pricePln": 36.99,
+    "grape": "Nero di Troia",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/negroamaro-70-cantine-falcone"
+  },
+  {
+    "id": 243,
+    "category": "red",
+    "name": "Nero di Troia 70, Cantine Falcone",
+    "pricePln": 36.99,
+    "grape": "Nero di Troia",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/nero-di-troia-70-cantine-falcone"
+  },
+  {
+    "id": 244,
+    "category": "red",
+    "name": "Primitivo 70, Cantine Falcone",
+    "pricePln": 29.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primitivo-70-cantine-falcone"
+  },
+  {
+    "id": 245,
+    "category": "red",
+    "name": "Shiraz Bin 28, Penfolds",
+    "pricePln": 189.99,
+    "grape": "",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/penfolds-bin-28-21"
+  },
+  {
+    "id": 246,
+    "category": "red",
+    "name": "Badagoni Mukuzani",
+    "pricePln": 39.99,
+    "grape": "Saperavi",
+    "country": "Gruzja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/badagoni-mukuzani"
+  },
+  {
+    "id": 247,
+    "category": "red",
+    "name": "Cabernet Sauvignon, Porta Cima",
+    "pricePln": 119.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/porta-cima-cabernet-sauvignon"
+  },
+  {
+    "id": 248,
+    "category": "red",
+    "name": "Carménère Reserva Especial, Santa Rita",
+    "pricePln": 39.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/santa-rita-120-reserva-especial-carmenere"
+  },
+  {
+    "id": 249,
+    "category": "red",
+    "name": "\"Bordo\", Dolina Samy Winnica Jankowice",
+    "pricePln": 99.99,
+    "grape": "Regent",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bordo-dolina-samy-winnica-jankowice"
+  },
+  {
+    "id": 250,
+    "category": "red",
+    "name": "Regent - Cabernet Cortis, Winnica Jadwiga",
+    "pricePln": 79.99,
+    "grape": "Cabernet Cortis",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/wino-gronowe-regent-cabernet-2017"
+  },
+  {
+    "id": 251,
+    "category": "red",
+    "name": "Zinfandel, Passiamo",
+    "pricePln": 45.99,
+    "grape": "Zinfandel",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zinfandel-passiamo"
+  },
+  {
+    "id": 252,
+    "category": "red",
+    "name": "Carménere Reserva Especial, Cono Sur",
+    "pricePln": 62.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/carmenere-reserva-especial-cono-sur"
+  },
+  {
+    "id": 253,
+    "category": "red",
+    "name": "Merlot Reserva Especial, Cono Sur",
+    "pricePln": 62.99,
+    "grape": "Merlot",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-reserva-especial-cono-sur"
+  },
+  {
+    "id": 254,
+    "category": "red",
+    "name": "Single Vineyard Carménère “28”, Cono Sur",
+    "pricePln": 77.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/single-vineyard-carmenere-28-cono-sur"
+  },
+  {
+    "id": 255,
+    "category": "red",
+    "name": "Ciliegiolo, Narni",
+    "pricePln": 39.99,
+    "grape": "Ciliegiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ciliegiolo-narni"
+  },
+  {
+    "id": 256,
+    "category": "red",
+    "name": "Montelouro Tinto",
+    "pricePln": 42.99,
+    "grape": "wieloszczepowe",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/montelouro-tinto"
+  },
+  {
+    "id": 257,
+    "category": "red",
+    "name": "Langhe Nebbiolo, Borgo Lame",
+    "pricePln": 64.99,
+    "grape": "Nebbiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/langhe-nebbiolo-borgo-lame"
+  },
+  {
+    "id": 258,
+    "category": "red",
+    "name": "Teroldego Rotaliano, Mezzacorona",
+    "pricePln": 49.99,
+    "grape": "Teroldego",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-clasici-teroldego-rotaliano"
+  },
+  {
+    "id": 259,
+    "category": "red",
+    "name": "Pinot Nero, Mezzacorona",
+    "pricePln": 52.99,
+    "grape": "Pinot Noir",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mezzacorona-clasici-pinot-nero-trentino"
+  },
+  {
+    "id": 260,
+    "category": "red",
+    "name": "Montepulciano D’Abruzzo, Sensi",
+    "pricePln": 34.99,
+    "grape": "",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/montepulciano-d-abruzzo-sensi"
+  },
+  {
+    "id": 261,
+    "category": "red",
+    "name": "9 Lives Apasionado, San Pedro",
+    "pricePln": 38.99,
+    "grape": "wieloszczepowe",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/9-lives-apasionado-san-pedro"
+  },
+  {
+    "id": 262,
+    "category": "red",
+    "name": "Comteroy, Rasteau",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/comteroy-rasteau"
+  },
+  {
+    "id": 263,
+    "category": "red",
+    "name": "Nero d’Avola - Cabernet Sauvignon, Rosso di Notte",
+    "pricePln": 49.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/nero-d-avola-cabernet-sauvignon-rosso-di-notte"
+  },
+  {
+    "id": 264,
+    "category": "red",
+    "name": "Domaine de Chevalier",
+    "pricePln": 379.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/domaine-de-chevalier-aoc-pessac-leognan"
+  },
+  {
+    "id": 265,
+    "category": "red",
+    "name": "Chevalier de Lascombes",
+    "pricePln": 199.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chevalier-de-lascombes-aoc"
+  },
+  {
+    "id": 266,
+    "category": "red",
+    "name": "L’Esprit de Chevalier",
+    "pricePln": 159.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/l-esprit-de-chevalier-pessac-leognan"
+  },
+  {
+    "id": 267,
+    "category": "red",
+    "name": "Château Malartic Lagravière",
+    "pricePln": 259.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-malartic-lagraviere-grand-cru-classe-pessac-leognan"
+  },
+  {
+    "id": 268,
+    "category": "red",
+    "name": "Le Comte de Malartic",
+    "pricePln": 109.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/le-comte-de-malartic-pessac-leognan"
+  },
+  {
+    "id": 269,
+    "category": "red",
+    "name": "Château Dauzac",
+    "pricePln": 299.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-dauzac-margaux"
+  },
+  {
+    "id": 270,
+    "category": "red",
+    "name": "Al-Cantara O'Scuru O'Scuru",
+    "pricePln": 149.99,
+    "grape": "Nerello Mascalese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/al-cantara-o-scuru-o-scuru"
+  },
+  {
+    "id": 271,
+    "category": "red",
+    "name": "Chianti Classico, Cafaggio",
+    "pricePln": 99.99,
+    "grape": "Sangiovese",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chianti-classico-cafaggio"
+  },
+  {
+    "id": 272,
+    "category": "red",
+    "name": "Susumaniello “70”, Cantine Falcone",
+    "pricePln": 29.99,
+    "grape": "Susumaniello",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/susumaniello-70-cantine-falcone"
+  },
+  {
+    "id": 273,
+    "category": "red",
+    "name": "Nebbiolo “Belgardo”, Terre Alfieri, Cascina Vèngore",
+    "pricePln": 84.99,
+    "grape": "Nebbiolo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/nebbiolo-belgardo-terre-alfieri-cascina-vengore"
+  },
+  {
+    "id": 274,
+    "category": "red",
+    "name": "Primitivo di Manduria “70”, Cantine Falcone",
+    "pricePln": 49.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primitivo-di-manduria-70-cantine-falcone"
+  },
+  {
+    "id": 275,
+    "category": "red",
+    "name": "Kaiken Indómito Malbec",
+    "pricePln": 56.99,
+    "grape": "Malbec",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/kaiken-indomito-malbec"
+  },
+  {
+    "id": 276,
+    "category": "red",
+    "name": "Kaiken Indómito Cabernet Franc",
+    "pricePln": 56.99,
+    "grape": "Cabernet Franc",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/kaiken-indomito-cabernet-franc"
+  },
+  {
+    "id": 277,
+    "category": "red",
+    "name": "Château Lynch-Moussas",
+    "pricePln": 219.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-lynch-moussas-pauillac"
+  },
+  {
+    "id": 278,
+    "category": "red",
+    "name": "Château d’Arsac",
+    "pricePln": 129.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-d-arsac"
+  },
+  {
+    "id": 279,
+    "category": "red",
+    "name": "Grenache - Shiraz, Wirra Wirra",
+    "pricePln": 69.99,
+    "grape": "Grenache",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/grenache-shiraz-wirra-wirra"
+  },
+  {
+    "id": 280,
+    "category": "red",
+    "name": "Merlot „Three Rocks”",
+    "pricePln": 27.99,
+    "grape": "Merlot",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-three-rocks"
+  },
+  {
+    "id": 281,
+    "category": "red",
+    "name": "Shiraz „Bull Trader”, Reschke",
+    "pricePln": 49.99,
+    "grape": "",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-bull-trader-reschke"
+  },
+  {
+    "id": 282,
+    "category": "red",
+    "name": "Cabernet Sauvignon „Cabernario No,8”",
+    "pricePln": 59.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-cabernario-no-8"
+  },
+  {
+    "id": 283,
+    "category": "red",
+    "name": "Château des Tourelles",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-des-tourelles-cru-bourgeois-medoc"
+  },
+  {
+    "id": 284,
+    "category": "red",
+    "name": "Château Moulin de Taffard",
+    "pricePln": 39.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-moulin-de-taffard-cru-bourgeois-medoc"
+  },
+  {
+    "id": 285,
+    "category": "red",
+    "name": "Château Olivier Grand Cru Classé",
+    "pricePln": 159.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-olivier-grand-cru-classe"
+  },
+  {
+    "id": 286,
+    "category": "red",
+    "name": "Bourgogne Gamay, Collin Bourisset",
+    "pricePln": 49.99,
+    "grape": "Gamay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bourgogne-gamay-collin-bourisset"
+  },
+  {
+    "id": 287,
+    "category": "red",
+    "name": "Dão Reserva, Cabriz",
+    "pricePln": 64.99,
+    "grape": "Aragonez",
+    "country": "Portugalia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/d-o-reserva-cabriz"
+  },
+  {
+    "id": 288,
+    "category": "red",
+    "name": "Gigondas, Reserve des Fustiers",
+    "pricePln": 79.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/gigondas-reserve-des-fustiers"
+  },
+  {
+    "id": 289,
+    "category": "red",
+    "name": "Château Panigon",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-panigon-medoc-cru-bourgeois"
+  },
+  {
+    "id": 290,
+    "category": "red",
+    "name": "Château German, Castillon Côtes de Bordeaux",
+    "pricePln": 44.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-german-castillon-cotes-de-bordeaux"
+  },
+  {
+    "id": 291,
+    "category": "red",
+    "name": "Château de Landiras, Graves",
+    "pricePln": 64.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-de-landiras-graves"
+  },
+  {
+    "id": 292,
+    "category": "red",
+    "name": "Volaverunt, Vino de Pago Aylés",
+    "pricePln": 39.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/volaverunt-vino-de-pago-ayles"
+  },
+  {
+    "id": 293,
+    "category": "red",
+    "name": "Cuvée Tradition, Château Isolette",
+    "pricePln": 49.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/isolette-cuvee-tradition-chateau-isolette"
+  },
+  {
+    "id": 294,
+    "category": "red",
+    "name": "Primitivo “Giro”, Fantini",
+    "pricePln": 59.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primitivo-giro-fantini"
+  },
+  {
+    "id": 295,
+    "category": "red",
+    "name": "Frappato „Cardilla”, Pellegrino",
+    "pricePln": 35.99,
+    "grape": "Frappato",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/frappato-cardilla-pellegrino"
+  },
+  {
+    "id": 296,
+    "category": "red",
+    "name": "Rioja Reserva, Solar Viejo",
+    "pricePln": 65.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-reserva-solar-viejo"
+  },
+  {
+    "id": 297,
+    "category": "red",
+    "name": "Rioja Reserva, Orube",
+    "pricePln": 62.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-reserva-orube"
+  },
+  {
+    "id": 298,
+    "category": "red",
+    "name": "Alicante Crianza, Monastrell, Nauta",
+    "pricePln": 49.99,
+    "grape": "",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/alicante-crianza-monastrell-nauta"
+  },
+  {
+    "id": 299,
+    "category": "red",
+    "name": "Merlot, Classic Series, Montes",
+    "pricePln": 39.99,
+    "grape": "Merlot",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-classic-series-montes"
+  },
+  {
+    "id": 300,
+    "category": "red",
+    "name": "Merlot, Gran Reserva, Castillo de Molina",
+    "pricePln": 49.99,
+    "grape": "Merlot",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-gran-reserva-castillo-de-molina"
+  },
+  {
+    "id": 301,
+    "category": "red",
+    "name": "Cabernet Sauvignon, Terroir Series, Kaiken",
+    "pricePln": 56.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-terroir-series-kaiken"
+  },
+  {
+    "id": 302,
+    "category": "red",
+    "name": "Malbec, Terroir Series, Kaiken",
+    "pricePln": 56.99,
+    "grape": "Malbec",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-terroir-series-kaiken"
+  },
+  {
+    "id": 303,
+    "category": "red",
+    "name": "Château Larrivet Haut-Brion, Pessac- Léognan",
+    "pricePln": 229.99,
+    "grape": "Cabernet Franc",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-larrivet-haut-brion-pessac-leognan-2022"
+  },
+  {
+    "id": 304,
+    "category": "red",
+    "name": "Apogeo de Apalta, Dos Almas",
+    "pricePln": 289.99,
+    "grape": "wieloszczepowe",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/dos-almas-apogeo-de-apalta"
+  },
+  {
+    "id": 305,
+    "category": "red",
+    "name": "Gran Reserva Red, Dos Almas",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/dos-almas-gran-reserva-red"
+  },
+  {
+    "id": 306,
+    "category": "red",
+    "name": "Cabernet Sauvignon, Monterey, District 7",
+    "pricePln": 79.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-monterey-district-7"
+  },
+  {
+    "id": 307,
+    "category": "red",
+    "name": "Cientoquince Red Blend, Bodegas la Rosa",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cientoquince-red-blend-bodegas-la-rosa"
+  },
+  {
+    "id": 308,
+    "category": "red",
+    "name": "Château Dassault",
+    "pricePln": 259.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-dassault-saint-emilion-grand-cru-classe"
+  },
+  {
+    "id": 309,
+    "category": "red",
+    "name": "Merlot Reserve, Artan",
+    "pricePln": 29.99,
+    "grape": "Merlot",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-reserve-artan"
+  },
+  {
+    "id": 310,
+    "category": "red",
+    "name": "Clos Margalaine",
+    "pricePln": 139.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/clos-margalaine-margaux"
+  },
+  {
+    "id": 311,
+    "category": "red",
+    "name": "Château Marquis de Terme",
+    "pricePln": 259.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-marquis-de-terme"
+  },
+  {
+    "id": 312,
+    "category": "red",
+    "name": "Château Grand Corbin",
+    "pricePln": 149.99,
+    "grape": "Cabernet Franc",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-grand-corbin-2020"
+  },
+  {
+    "id": 313,
+    "category": "red",
+    "name": "Pinotage, Lutzville",
+    "pricePln": 42.99,
+    "grape": "Pinotage",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinotage-lutzville"
+  },
+  {
+    "id": 314,
+    "category": "red",
+    "name": "Pinotage, Francois Le Vaillant, Lutzville",
+    "pricePln": 84.99,
+    "grape": "Pinotage",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinotage-francois-le-vaillant-lutzville"
+  },
+  {
+    "id": 315,
+    "category": "red",
+    "name": "Shiraz, Credo",
+    "pricePln": 79.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-credo"
+  },
+  {
+    "id": 316,
+    "category": "red",
+    "name": "Cepas Antiquas Garnacha, Martínez Corta",
+    "pricePln": 199.99,
+    "grape": "Grenache",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cepas-antiquas-garnacha-martinez-corta"
+  },
+  {
+    "id": 317,
+    "category": "red",
+    "name": "Pinot Noir, Winnica Niemczańska",
+    "pricePln": 99.99,
+    "grape": "Pinot Noir",
+    "country": "Polska",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinot-noir-winnica-niemczanska"
+  },
+  {
+    "id": 318,
+    "category": "red",
+    "name": "Shiraz-Cabernet, Rawson’s Retreat",
+    "pricePln": 59.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-cabernet-rawson-s-retreat"
+  },
+  {
+    "id": 319,
+    "category": "red",
+    "name": "Merlot Reserva, Santa Alicia",
+    "pricePln": 36.99,
+    "grape": "Merlot",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-reserva-santa-alicia"
+  },
+  {
+    "id": 320,
+    "category": "red",
+    "name": "Syrah Reserva, Santa Alicia",
+    "pricePln": 36.99,
+    "grape": "",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/syrah-reserva-santa-alicia"
+  },
+  {
+    "id": 321,
+    "category": "red",
+    "name": "Pinotage Signature Collection, Spier",
+    "pricePln": 49.99,
+    "grape": "Pinotage",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinotage-signature-collection-spier"
+  },
+  {
+    "id": 322,
+    "category": "red",
+    "name": "Shiraz Signature Collection, Spier",
+    "pricePln": 49.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-signature-collection-spier"
+  },
+  {
+    "id": 323,
+    "category": "red",
+    "name": "Cabernet Sauvignon Reserva, Santa Alicia",
+    "pricePln": 36.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-reserva-santa-alicia"
+  },
+  {
+    "id": 324,
+    "category": "red",
+    "name": "Alpha M, Montes",
+    "pricePln": 299.99,
+    "grape": "wieloszczepowe",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/alpha-m-montes"
+  },
+  {
+    "id": 325,
+    "category": "red",
+    "name": "Montes Folly",
+    "pricePln": 359.99,
+    "grape": "",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/montes-folly"
+  },
+  {
+    "id": 326,
+    "category": "red",
+    "name": "Château Roche-Lalande „La Croix”",
+    "pricePln": 109.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-roche-lalande-la-croix"
+  },
+  {
+    "id": 327,
+    "category": "red",
+    "name": "Château d’Argan",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-d-argan-cru-bourgeois"
+  },
+  {
+    "id": 328,
+    "category": "red",
+    "name": "L’Abeille de Lalande",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/l-abeille-de-lalande"
+  },
+  {
+    "id": 329,
+    "category": "red",
+    "name": "Baron de Lestac",
+    "pricePln": 44.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/baron-de-lestac"
+  },
+  {
+    "id": 330,
+    "category": "red",
+    "name": "Château Aney",
+    "pricePln": 79.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-aney-cru-bourgeois"
+  },
+  {
+    "id": 331,
+    "category": "red",
+    "name": "Château Pey de Pont (Médoc Cru Bourgeois)",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-pey-de-pont-cru-bourgeois"
+  },
+  {
+    "id": 332,
+    "category": "red",
+    "name": "Château Beau-Site",
+    "pricePln": 74.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-beau-site"
+  },
+  {
+    "id": 333,
+    "category": "red",
+    "name": "Esprit des Baptistins",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/esprit-des-baptistins"
+  },
+  {
+    "id": 334,
+    "category": "red",
+    "name": "Syrah Alpha, Montes",
+    "pricePln": 79.99,
+    "grape": "",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/syrah-alpha"
+  },
+  {
+    "id": 335,
+    "category": "red",
+    "name": "Cabernet Sauvignon, Castillo de Molina Gran Reserva, San Pedro",
+    "pricePln": 49.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-castillo-de-molina-reserva-san-pedro"
+  },
+  {
+    "id": 336,
+    "category": "red",
+    "name": "Haut Côtes de Beaune, Cellier de Saint Jean",
+    "pricePln": 69.99,
+    "grape": "Pinot Noir",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/haut-cotes-de-beaune-cellier-de-saint-jean"
+  },
+  {
+    "id": 337,
+    "category": "red",
+    "name": "Moulin-à-Vent, Collin Bourisset",
+    "pricePln": 49.99,
+    "grape": "Gamay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/moulin-a-vent-collin-bourisset"
+  },
+  {
+    "id": 338,
+    "category": "red",
+    "name": "Malbec Reserva, Montes",
+    "pricePln": 49.99,
+    "grape": "Malbec",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-reserva-montes"
+  },
+  {
+    "id": 339,
+    "category": "red",
+    "name": "Carménère Reserva, Castillo de Molina, San Pedro",
+    "pricePln": 49.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/carmenere-reserva-castillo-de-molina-san-pedro"
+  },
+  {
+    "id": 340,
+    "category": "red",
+    "name": "Cali Red by Snoop",
+    "pricePln": 79.99,
+    "grape": "wieloszczepowe",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cali-red-snoop-dogg-19-crimes"
+  },
+  {
+    "id": 341,
+    "category": "red",
+    "name": "Malbec Especial, Kaiken",
+    "pricePln": 45.99,
+    "grape": "Malbec",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-especial-kaiken"
+  },
+  {
+    "id": 342,
+    "category": "red",
+    "name": "Cabernet-Shiraz, Turtle Dreaming",
+    "pricePln": 54.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-shiraz-turtle-dreaming"
+  },
+  {
+    "id": 343,
+    "category": "red",
+    "name": "Zinfandel Reserve, Mauro",
+    "pricePln": 62.99,
+    "grape": "Zinfandel",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/zinfandel-reserve-lodi-mauro"
+  },
+  {
+    "id": 344,
+    "category": "red",
+    "name": "Primitivo del Salento Alberello, Mauro",
+    "pricePln": 59.99,
+    "grape": "Primitivo",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/primitivo-del-salento-alberello-mauro"
+  },
+  {
+    "id": 345,
+    "category": "red",
+    "name": "Vacqueyras, Maison Laurent Chautemps",
+    "pricePln": 63.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/vacqueyras-maison-laurent-chautemps"
+  },
+  {
+    "id": 346,
+    "category": "red",
+    "name": "Bobal Negro, Vicente Gandia",
+    "pricePln": 69.99,
+    "grape": "Bobal",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bobal-negro-vicente-gandia-0-75l-14"
+  },
+  {
+    "id": 347,
+    "category": "red",
+    "name": "Oriol Negre",
+    "pricePln": 69.99,
+    "grape": "wieloszczepowe",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/oriol-negre-0-75l-14-5"
+  },
+  {
+    "id": 348,
+    "category": "red",
+    "name": "Carménère, Agua Santa",
+    "pricePln": 46.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/carmenere-agua-santa-0-75l-14-5"
+  },
+  {
+    "id": 349,
+    "category": "red",
+    "name": "Amarone, Almorano",
+    "pricePln": 129.99,
+    "grape": "Corvina",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/amarone-della-valpolicella-villa-molino"
+  },
+  {
+    "id": 350,
+    "category": "red",
+    "name": "Valpolicella Ripasso, Almorano",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/valpolicella-ripasso"
+  },
+  {
+    "id": 351,
+    "category": "red",
+    "name": "Faustino VII, Bodegas Faustino",
+    "pricePln": 34.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/faustino-vii-bodegas-faustino"
+  },
+  {
+    "id": 352,
+    "category": "red",
+    "name": "Garnacha „Cosos”, Bodegas Aragonesas",
+    "pricePln": 39.99,
+    "grape": "Garnacha",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/garnacha-cosos-bodegas-aragonesas"
+  },
+  {
+    "id": 353,
+    "category": "red",
+    "name": "Cabernet Sauvignon „Ultra”, Kaiken",
+    "pricePln": 72.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-ultra-kaiken"
+  },
+  {
+    "id": 354,
+    "category": "red",
+    "name": "Ermitage, Bock",
+    "pricePln": 59.99,
+    "grape": "Cabernet Franc",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ermitage-bock-0-75l-14"
+  },
+  {
+    "id": 355,
+    "category": "red",
+    "name": "Cabernet Sauvignon Alpha, Montes",
+    "pricePln": 79.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/syrah-alpha-montes"
+  },
+  {
+    "id": 356,
+    "category": "red",
+    "name": "Pinot Noir, Alpha, Montes",
+    "pricePln": 79.99,
+    "grape": "Pinot Noir",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinot-noir-montes-alpha"
+  },
+  {
+    "id": 357,
+    "category": "red",
+    "name": "Cab, Apothic Wines",
+    "pricePln": 62.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-apothic"
+  },
+  {
+    "id": 358,
+    "category": "red",
+    "name": "Cabernet Sauvignon, Golden Kaan",
+    "pricePln": 35.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-golden-kaan"
+  },
+  {
+    "id": 359,
+    "category": "red",
+    "name": "Cabernet Sauvignon „BIN 45”, Lindemans",
+    "pricePln": 39.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-bin-45-lindemans"
+  },
+  {
+    "id": 360,
+    "category": "red",
+    "name": "Malbec, Ultra, Kaiken",
+    "pricePln": 69.99,
+    "grape": "Malbec",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-ultra-kaiken"
+  },
+  {
+    "id": 361,
+    "category": "red",
+    "name": "Pinotage, Golden Kaan",
+    "pricePln": 35.99,
+    "grape": "Pinotage",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pinotage-golden-kaan"
+  },
+  {
+    "id": 362,
+    "category": "red",
+    "name": "Shiraz, Golden Kaan",
+    "pricePln": 35.99,
+    "grape": "",
+    "country": "RPA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-golden-kaan"
+  },
+  {
+    "id": 363,
+    "category": "red",
+    "name": "Carménère 9 Lives Reserve, San Pedro",
+    "pricePln": 34.99,
+    "grape": "Carménère",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/carmenere-9-lives-reserve-san-pedro"
+  },
+  {
+    "id": 364,
+    "category": "red",
+    "name": "Shiraz BIN 50, Lindemans",
+    "pricePln": 38.99,
+    "grape": "",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-bin-50-lindemans"
+  },
+  {
+    "id": 365,
+    "category": "red",
+    "name": "Cabernet Sauvignon Reserve “Delirious”, 9 Lives, San Pedro",
+    "pricePln": 38.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/9-lives-delirious-cabernet-sauvignon-reserve"
+  },
+  {
+    "id": 366,
+    "category": "red",
+    "name": "Malbec, Squealing Pig",
+    "pricePln": 62.99,
+    "grape": "Malbec",
+    "country": "Argentyna",
+    "lidlUrl": "https://winnicalidla.pl/produkt/malbec-squealing-pig"
+  },
+  {
+    "id": 367,
+    "category": "red",
+    "name": "Inferno, Apothic Wines",
+    "pricePln": 64.99,
+    "grape": "wieloszczepowe",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/inferno-apothic-wines"
+  },
+  {
+    "id": 368,
+    "category": "red",
+    "name": "Dark, Apothic Wines",
+    "pricePln": 52.99,
+    "grape": "wieloszczepowe",
+    "country": "USA",
+    "lidlUrl": "https://winnicalidla.pl/produkt/dark-apothic-wines"
+  },
+  {
+    "id": 369,
+    "category": "red",
+    "name": "Ribera del Duera Crianza, Celeste, Pago del Cielo",
+    "pricePln": 79.99,
+    "grape": "Tempranillo",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ribera-del-duero-crianza-celeste-pago-del-cielo"
+  },
+  {
+    "id": 370,
+    "category": "red",
+    "name": "Cabernet Sauvignon Reserva „Gran Coronas”, Torres",
+    "pricePln": 59.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-reserva-gran-coronas-torres"
+  },
+  {
+    "id": 371,
+    "category": "red",
+    "name": "Shiraz-Cabernet “Koonunga Hill”, Penfolds",
+    "pricePln": 78.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-cabernet-koonunga-hill-penfolds"
+  },
+  {
+    "id": 372,
+    "category": "red",
+    "name": "Cabernet Sauvignon „Onest”, Vinăria din Vale",
+    "pricePln": 34.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Mołdawia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-sauvignon-onest-vinaria-din-vale"
+  },
+  {
+    "id": 373,
+    "category": "red",
+    "name": "Merlot „Onest”, Vinăria din Vale",
+    "pricePln": 34.99,
+    "grape": "Merlot",
+    "country": "Mołdawia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/merlot-onest-vinaria-din-vale"
+  },
+  {
+    "id": 374,
+    "category": "red",
+    "name": "Napareuli, Tanadi",
+    "pricePln": 45.99,
+    "grape": "Saperavi",
+    "country": "Gruzja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/napareuli-czerwone-wytrawne"
+  },
+  {
+    "id": 375,
+    "category": "red",
+    "name": "Château Boyd-Cantenac",
+    "pricePln": 349.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-boyd-cantenac-margaux"
+  },
+  {
+    "id": 376,
+    "category": "red",
+    "name": "Château Lespault-Martillac",
+    "pricePln": 139.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-lespault-martillac-pessac-leognan"
+  },
+  {
+    "id": 377,
+    "category": "red",
+    "name": "Syrah, Balga",
+    "pricePln": 36.99,
+    "grape": "",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/syrah-balga"
+  },
+  {
+    "id": 378,
+    "category": "red",
+    "name": "Cabernet Franc Reserve “Hidaspetre”, Mészáros Pál, Szekszárd",
+    "pricePln": 49.99,
+    "grape": "Cabernet Franc",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/cabernet-franc-reserve-hidaspetre-meszaros-pal-0-75l-14-5"
+  },
+  {
+    "id": 379,
+    "category": "red",
+    "name": "Kislak, Légli Géza",
+    "pricePln": 59.99,
+    "grape": "wieloszczepowe",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/kislak-kislaki-bormanufaktura"
+  },
+  {
+    "id": 380,
+    "category": "red",
+    "name": "Szekszárdi Bikaver “Örökség\", Takler",
+    "pricePln": 49.99,
+    "grape": "wieloszczepowe",
+    "country": "Węgry",
+    "lidlUrl": "https://winnicalidla.pl/produkt/szekszardi-bikaver-orokseg-takler"
+  },
+  {
+    "id": 381,
+    "category": "red",
+    "name": "Rioja Crianza Tinto, Beronia 2018",
+    "pricePln": 45.99,
+    "grape": "Garnacha",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/rioja-crianza-tinto-beronia-2018"
+  },
+  {
+    "id": 382,
+    "category": "red",
+    "name": "Chateau Marojallia",
+    "pricePln": 219.99,
+    "grape": "Cabernet Sauvignon",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-marojallia-margaux"
+  },
+  {
+    "id": 383,
+    "category": "red",
+    "name": "Château la Couspadue",
+    "pricePln": 219.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/chateau-la-couspadue"
+  },
+  {
+    "id": 384,
+    "category": "red",
+    "name": "Mukuzani, Tanadi",
+    "pricePln": 45.99,
+    "grape": "Saperavi",
+    "country": "Gruzja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/tanadi-mukuzani-0-75l-14"
+  },
+  {
+    "id": 385,
+    "category": "red",
+    "name": "Brindisi Rosso Riserva DOP",
+    "pricePln": 44.99,
+    "grape": "Malvasia Nera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/brindisi-rosso-riserva-dop"
+  },
+  {
+    "id": 386,
+    "category": "red",
+    "name": "Shiraz, The Second Fleet",
+    "pricePln": 45.99,
+    "grape": "",
+    "country": "Australia",
+    "lidlUrl": "https://winnicalidla.pl/produkt/shiraz-the-second-fleet-mc-laren-vale-gi"
+  },
+  {
+    "id": 387,
+    "category": "red",
+    "name": "Morgon, Collin-Bourisset",
+    "pricePln": 49.99,
+    "grape": "Gamay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/morgon-collin-bourisset"
+  },
+  {
+    "id": 388,
+    "category": "sparkling",
+    "name": "G.H. Mumm Cordon Rouge Champagne + kartonik",
+    "pricePln": 179.99,
+    "grape": "Pinot Noir",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/mumm-rouge-0-75l-12-5-kartonik"
+  },
+  {
+    "id": 389,
+    "category": "sparkling",
+    "name": "DS Prosecco Rosé",
+    "pricePln": 89.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/ds-prosecco-rose"
+  },
+  {
+    "id": 390,
+    "category": "sparkling",
+    "name": "Link Glera Pinot Nero",
+    "pricePln": 79.99,
+    "grape": "Lambrusco di Sorbara",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/link-glera-pinot-nero"
+  },
+  {
+    "id": 391,
+    "category": "sparkling",
+    "name": "Champagne Brut Rosé, Alfred Gratien",
+    "pricePln": 199.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/champagne-brut-rose-alfred-gratien"
+  },
+  {
+    "id": 392,
+    "category": "sparkling",
+    "name": "Aqua Santa Brut Rosé",
+    "pricePln": 54.99,
+    "grape": "wieloszczepowe",
+    "country": "Chile",
+    "lidlUrl": "https://winnicalidla.pl/produkt/aqua-santa-brut-rose"
+  },
+  {
+    "id": 393,
+    "category": "sparkling",
+    "name": "Prosecco Treviso Rose Brut Millesimato, Hikkih",
+    "pricePln": 48.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-treviso-rose-brut-millesimato-hikkih"
+  },
+  {
+    "id": 394,
+    "category": "sparkling",
+    "name": "Cava Brut “Elyssia” Pinot Noir, Freixenet",
+    "pricePln": 59.99,
+    "grape": "Pinot Noir",
+    "country": "Hiszpania",
+    "lidlUrl": "https://winnicalidla.pl/produkt/elyssia-pinot-noir-cava-freixenet"
+  },
+  {
+    "id": 395,
+    "category": "sparkling",
+    "name": "Prosecco Rosé, Zonin",
+    "pricePln": 44.99,
+    "grape": "Glera",
+    "country": "Włochy",
+    "lidlUrl": "https://winnicalidla.pl/produkt/prosecco-rose-zonin"
+  },
+  {
+    "id": 396,
+    "category": "sparkling",
+    "name": "Champagne Brut Royal Rosé, Pommery",
+    "pricePln": 249.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/pommery-brut-rose-royal-0-75l-12-5"
+  },
+  {
+    "id": 397,
+    "category": "sparkling",
+    "name": "Champagne Rosé “Sauvage”, Piper-Heidsieck",
+    "pricePln": 229.99,
+    "grape": "Chardonnay",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/piper-heidsieck-champagne-rose-sauvage"
+  },
+  {
+    "id": 398,
+    "category": "sparkling",
+    "name": "Bissinger Champagne Brut Rosé",
+    "pricePln": 149.99,
+    "grape": "wieloszczepowe",
+    "country": "Francja",
+    "lidlUrl": "https://winnicalidla.pl/produkt/bissinger-champagne-brut-rose"
+  }
+]

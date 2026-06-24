@@ -1,0 +1,3584 @@
+[
+  {
+    "id": 1,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Matanzas Creek Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/matanzas-creek-winery-chardonnay-alexander-valley/w/1556989",
+    "confidence": 0.7666666666666666,
+    "query": "jacob's creek chardonnay"
+  },
+  {
+    "id": 2,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Luc Belaire Gold Brut",
+    "vivinoUrl": "https://www.vivino.com/en/luc-belaire-gold-brut/w/5599160",
+    "confidence": 1,
+    "query": "luc belaire brut gold"
+  },
+  {
+    "id": 3,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2857142857142857,
+    "query": "24 carati bianco"
+  },
+  {
+    "id": 4,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 5,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Von Winning Sauvignon Blanc II 2023",
+    "vivinoUrl": "https://www.vivino.com/en/von-winning-sauvignon-blanc-ii/w/2412168",
+    "confidence": 0.5444444444444444,
+    "query": "faustino vii sauvignon blanc"
+  },
+  {
+    "id": 6,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Bodegas Faustino Faustino VII Blanco 2020",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-faustino-vii-blanco/w/22352",
+    "confidence": 0.75,
+    "query": "faustino vii rioja blanco"
+  },
+  {
+    "id": 7,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Bodegas Faustino V Reserva 2018",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-v-reserva/w/1386795",
+    "confidence": 0.75,
+    "query": "faustino v rioja reserva"
+  },
+  {
+    "id": 8,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Bodegas Faustino Faustino I Gran Reserva 2020",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-faustino-i-gran-reserva/w/12781867",
+    "confidence": 0.8,
+    "query": "faustino i rioja gran reserva tempranillo"
+  },
+  {
+    "id": 9,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Bodegas Faustino Faustino I Gran Reserva 2020",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-faustino-i-gran-reserva/w/12781867",
+    "confidence": 0.7272727272727273,
+    "query": "faustino i rioja blanco gran reserva"
+  },
+  {
+    "id": 10,
+    "status": "matched",
+    "rating": 3.3,
+    "matchName": "True Colours Cava Brut 2025",
+    "vivinoUrl": "https://www.vivino.com/en/true-colours-cava-brut/w/5287716",
+    "confidence": 0.5714285714285714,
+    "query": "faustino cava brut"
+  },
+  {
+    "id": 11,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Zonin Prosecco N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/zonin-prosecco-prosecco/w/6152269",
+    "confidence": 0.5714285714285714,
+    "query": "zonin prosecco frizzante"
+  },
+  {
+    "id": 12,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Masottina Cuvée Rosé Extra Dry N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/masottina-cuvee-rose-extra-dry/w/2625810",
+    "confidence": 0.5,
+    "query": "zonin gran cuvée extra dry"
+  },
+  {
+    "id": 13,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Casa Santos Lima Bonavita Branco 2023",
+    "vivinoUrl": "https://www.vivino.com/en/casa-santos-lima-bonavita-branco/w/4664341",
+    "confidence": 0.7272727272727273,
+    "query": "alteza reserva branco casa santos lima"
+  },
+  {
+    "id": 14,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "arrojo branco companhia dos vinhos do douro"
+  },
+  {
+    "id": 15,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Jankara Vermentino di Gallura Superiore 2024",
+    "vivinoUrl": "https://www.vivino.com/en/jankara-vermentino-di-gallura-superiore/w/1536684",
+    "confidence": 0.8272727272727273,
+    "query": "meoru vermentino di gallura docg superiore"
+  },
+  {
+    "id": 16,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 17,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Il Torchio Vermentino Il Bianco 2024",
+    "vivinoUrl": "https://www.vivino.com/en/il-torchio-248859-vermentino-il-bianco/w/2267118",
+    "confidence": 0.6,
+    "query": "il palazzo vermentino toscana vermentino"
+  },
+  {
+    "id": 18,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "caos terre d’abruzzo bianco citra"
+  },
+  {
+    "id": 19,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 20,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 21,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 22,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 23,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 24,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Cloudy Bay Sauvignon Blanc 2025",
+    "vivinoUrl": "https://www.vivino.com/en/cloudy-bay-sauvignon-blanc/w/18978",
+    "confidence": 1,
+    "query": "cloudy bay sauvignon blanc"
+  },
+  {
+    "id": 25,
+    "status": "matched",
+    "rating": 4.5,
+    "matchName": "Dom Ruinart Blanc de Blancs Brut Champagne 1996",
+    "vivinoUrl": "https://www.vivino.com/en/ruinart-dom-ruinart-blanc-de-blancs-brut-champagne/w/1192720",
+    "confidence": 0.6,
+    "query": "champagne ruinart de ruinart"
+  },
+  {
+    "id": 26,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Veuve Clicquot Vintage Brut Champagne 2008",
+    "vivinoUrl": "https://www.vivino.com/en/veuve-clicquot-vintage-brut-champagne/w/1141123",
+    "confidence": 0.7272727272727273,
+    "query": "champagne veuve clicquot brut w kartoniku"
+  },
+  {
+    "id": 27,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "riesling waltraud torres"
+  },
+  {
+    "id": 28,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 29,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2857142857142857,
+    "query": "viognier medusa"
+  },
+  {
+    "id": 30,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Marques de Casa Concha Chardonnay 2020",
+    "vivinoUrl": "https://www.vivino.com/en/marques-de-casa-concha-chardonnay/w/20726",
+    "confidence": 1,
+    "query": "chardonnay marques de casa concha"
+  },
+  {
+    "id": 31,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 32,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "orange bedoba kisi"
+  },
+  {
+    "id": 33,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Anna de Codorniu Brut Rosé N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/anna-de-codorniu-brut-rose/w/1223535",
+    "confidence": 0.6666666666666666,
+    "query": "anna de codorniu cava brut"
+  },
+  {
+    "id": 34,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.46153846153846156,
+    "query": "cava brut cuvée clasico organic codorniu"
+  },
+  {
+    "id": 35,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Oak Farm Chardonnay 2023",
+    "vivinoUrl": "https://www.vivino.com/en/oak-farm-chardonnay/w/1866458",
+    "confidence": 0.7666666666666666,
+    "query": "chardonnay oak austo"
+  },
+  {
+    "id": 36,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Camina Verdejo 2022",
+    "vivinoUrl": "https://www.vivino.com/en/camina-verdejo/w/4713561",
+    "confidence": 0.6,
+    "query": "verdejo valdubón verdejo"
+  },
+  {
+    "id": 37,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Vega Barcelona Cava Selección Brut N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/vega-barcelona-cava-seleccion-brut/w/1323162",
+    "confidence": 0.5454545454545454,
+    "query": "cava brut selección montesquius"
+  },
+  {
+    "id": 38,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 39,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 40,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4444444444444444,
+    "query": "priorat blanc morlanda"
+  },
+  {
+    "id": 41,
+    "status": "matched",
+    "rating": 3.1,
+    "matchName": "Trapiche Astica Chardonnay 2024",
+    "vivinoUrl": "https://www.vivino.com/en/trapiche-astica-chardonnay/w/1706226",
+    "confidence": 0.6714285714285714,
+    "query": "vynas trapiche reserve chardonnay chardonnay"
+  },
+  {
+    "id": 42,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Prosecco Millesimato Extra Dry 2024",
+    "vivinoUrl": "https://www.vivino.com/en/mille-168009-prosecco-millesimato-extra-dry/w/1646484",
+    "confidence": 0.75,
+    "query": "prosecco extra dry torresella"
+  },
+  {
+    "id": 43,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Parini Prosecco Rosé Brut 2024",
+    "vivinoUrl": "https://www.vivino.com/en/parini-prosecco-rose-brut/w/10309362",
+    "confidence": 0.5714285714285714,
+    "query": "ds prosecco brut"
+  },
+  {
+    "id": 44,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Adega Ponte da Barca Gafa Reserva Alvarinho 2024",
+    "vivinoUrl": "https://www.vivino.com/en/ponte-da-barca-gafa-reserva-alvarinho/w/11351792",
+    "confidence": 0.5,
+    "query": "alvarinho reserva fiuza"
+  },
+  {
+    "id": 45,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Gusbourne Blanc de Blancs 2019",
+    "vivinoUrl": "https://www.vivino.com/en/gusbourne-blanc-de-blancs/w/1493112",
+    "confidence": 0.75,
+    "query": "ds blanc de blancs"
+  },
+  {
+    "id": 46,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "De Wetshof Bateleur Chardonnay 2017",
+    "vivinoUrl": "https://www.vivino.com/en/de-wetshof-bateleur-chardonnay/w/1232263",
+    "confidence": 0.6,
+    "query": "chardonnay “diesse” de stefani chardonnay"
+  },
+  {
+    "id": 47,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 48,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Illumination Sauvignon Blanc 2024",
+    "vivinoUrl": "https://www.vivino.com/en/illumination-sauvignon-blanc/w/1129841",
+    "confidence": 0.7666666666666666,
+    "query": "ds sauvignon blanc"
+  },
+  {
+    "id": 49,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 50,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "De Stefani DS Pinot Grigio 2023",
+    "vivinoUrl": "https://www.vivino.com/en/de-stefani-ds-pinot-grigio/w/6368991",
+    "confidence": 0.9,
+    "query": "pinot grigio “diesse” de stefani"
+  },
+  {
+    "id": 51,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 52,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 53,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 54,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 55,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Casa Ferreirinha Vinha Grande Douro 2022",
+    "vivinoUrl": "https://www.vivino.com/en/casa-ferreirinha-vinha-grande-douro/w/75982",
+    "confidence": 0.8,
+    "query": "casa ferreirinha vinha grande branco"
+  },
+  {
+    "id": 56,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Porter Creek Pinot Noir 2022",
+    "vivinoUrl": "https://www.vivino.com/en/porter-creek-vineyards-pinot-noir/w/1371027",
+    "confidence": 0.6666666666666666,
+    "query": "jacob's creek chardonnay pinot noir"
+  },
+  {
+    "id": 57,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "salcuta feteasca alba"
+  },
+  {
+    "id": 58,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Von Winning Sauvignon Blanc II 2025",
+    "vivinoUrl": "https://www.vivino.com/en/von-winning-sauvignon-blanc-ii/w/2412168",
+    "confidence": 0.5,
+    "query": "sauvignon blanc “sabat” winnica celtica"
+  },
+  {
+    "id": 59,
+    "status": "matched",
+    "rating": 3.3,
+    "matchName": "L. A. Cetto Chardonnay 2024",
+    "vivinoUrl": "https://www.vivino.com/en/la-cetto-chardonnay/w/2039097",
+    "confidence": 0.6,
+    "query": "chardonnay star 3 l chardonnay"
+  },
+  {
+    "id": 60,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Campo Viejo Cava Brut Reserva 1988",
+    "vivinoUrl": "https://www.vivino.com/en/campo-viejo-cava-brut-reserva/w/10689496",
+    "confidence": 0.8888888888888888,
+    "query": "cava brut campo viejo"
+  },
+  {
+    "id": 61,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Alfred Gratien Blanc de Blancs Brut Champagne Grand Cru 2015",
+    "vivinoUrl": "https://www.vivino.com/en/fr-alfred-gratien-blanc-de-blancs-brut-champagne-grand-cru/w/2047803",
+    "confidence": 1,
+    "query": "champagne brut blanc de blancs grand cru alfred gratien"
+  },
+  {
+    "id": 62,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Alfred Gratien Brut Millésimé Champagne 1999",
+    "vivinoUrl": "https://www.vivino.com/en/fr-alfred-gratien-champagne-brut-millesime/w/1194036",
+    "confidence": 0.7272727272727273,
+    "query": "champagne brut “cuvee paradis” alfred gratien"
+  },
+  {
+    "id": 63,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2857142857142857,
+    "query": "susana sempre blanco"
+  },
+  {
+    "id": 64,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4444444444444444,
+    "query": "torrontés “acordeón” finca ferrer torrontes"
+  },
+  {
+    "id": 65,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Tre Monti Doppio Bianco Pignoletto Frizzante 2024",
+    "vivinoUrl": "https://www.vivino.com/en/tre-monti-doppio-bianco-pignoletto-frizzante/w/2024553",
+    "confidence": 0.5444444444444444,
+    "query": "pignoletto frizzante galassi"
+  },
+  {
+    "id": 66,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 67,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 68,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 69,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Ocean Road Sauvignon Blanc 2024",
+    "vivinoUrl": "https://www.vivino.com/en/ocean-road-sauvignon-blanc/w/10802852",
+    "confidence": 0.85,
+    "query": "sauvignon blanc stony ocean"
+  },
+  {
+    "id": 70,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Astrolabe Marlborough Sauvignon Blanc 2022",
+    "vivinoUrl": "https://www.vivino.com/en/astrolabe-marlborough-sauvignon-blanc/w/1164351",
+    "confidence": 0.7666666666666666,
+    "query": "sauvignon blanc marlborough stony ocean"
+  },
+  {
+    "id": 71,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "chardonnay “select” koblevo"
+  },
+  {
+    "id": 72,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Falcone Chardonnay 2018",
+    "vivinoUrl": "https://www.vivino.com/en/falcone-family-vineyards-chardonnay/w/1098549",
+    "confidence": 0.7666666666666666,
+    "query": "chardonnay “70” cantine falcone chardonnay"
+  },
+  {
+    "id": 73,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Cascina Chicco Roero Arneis Anterisio 2022",
+    "vivinoUrl": "https://www.vivino.com/en/cascina-chicco-roero-arneis-anterisio/w/20944",
+    "confidence": 0.9,
+    "query": "roero arneis “anterisio” cascina chicco"
+  },
+  {
+    "id": 74,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4444444444444444,
+    "query": "semillon-sauvignon blanc turtle dreaming"
+  },
+  {
+    "id": 75,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Fortant Sauvignon Blanc 2021",
+    "vivinoUrl": "https://www.vivino.com/en/fortant-sauvignon-blanc/w/2402178",
+    "confidence": 0.6714285714285714,
+    "query": "sauvignon “terroir littoral” fortant sauvignon blanc"
+  },
+  {
+    "id": 76,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 77,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 78,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Tiberio Pecorino 2023",
+    "vivinoUrl": "https://www.vivino.com/en/tiberio-pecorino/w/1302752",
+    "confidence": 0.6,
+    "query": "pecorino passiamo pecorino"
+  },
+  {
+    "id": 79,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 80,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 81,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3076923076923077,
+    "query": "vollì extra dry 5 5"
+  },
+  {
+    "id": 82,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 83,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 84,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Yealands Sauvignon Blanc 2025",
+    "vivinoUrl": "https://www.vivino.com/en/yealands-sauvignon-blanc/w/7538572",
+    "confidence": 1,
+    "query": "sauvignon blanc yealands"
+  },
+  {
+    "id": 85,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 86,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Mezzacorona Pinot Grigio 2025",
+    "vivinoUrl": "https://www.vivino.com/en/mezza-corona-pinot-grigio-della-venezie/w/10964654",
+    "confidence": 1,
+    "query": "pinot grigio mezzacorona"
+  },
+  {
+    "id": 87,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "müller-thurgau mezzacorona"
+  },
+  {
+    "id": 88,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Mezzacorona Chardonnay Dolomiti 2024",
+    "vivinoUrl": "https://www.vivino.com/en/mezza-corona-chardonnay-dolomiti/w/1152036",
+    "confidence": 0.9,
+    "query": "chardonnay mezzacorona"
+  },
+  {
+    "id": 89,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Pasqua Vigneti e Cantine Pinot Grigio delle Venezie 2016",
+    "vivinoUrl": "https://www.vivino.com/en/pasqua-vigneti-e-cantine-pinot-grigio-delle-venezie/w/18117",
+    "confidence": 0.6333333333333333,
+    "query": "mezzacorona 9 pinot grigio vigneti delle dolomiti pinot grigio"
+  },
+  {
+    "id": 90,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 91,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Avinyó Cava Reserva Brut 2022",
+    "vivinoUrl": "https://www.vivino.com/en/avinyo-cava-reserva-brut/w/1606523",
+    "confidence": 0.75,
+    "query": "cava brut reserva vilarnau"
+  },
+  {
+    "id": 92,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 93,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 94,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 95,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Vasse Felix Chardonnay 2022",
+    "vivinoUrl": "https://www.vivino.com/en/vasse-felix-chardonnay/w/1779310",
+    "confidence": 0.6714285714285714,
+    "query": "chardonnay “orquestra” felix solis chardonnay"
+  },
+  {
+    "id": 96,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Familia Torres Sangre de Toro Original 2022",
+    "vivinoUrl": "https://www.vivino.com/en/familia-torres-sangre-de-toro-original/w/7195399",
+    "confidence": 0.6,
+    "query": "sangre de toro blanco"
+  },
+  {
+    "id": 97,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 98,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "chardonnay “the howlings”"
+  },
+  {
+    "id": 99,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Mongarda Valdobbiadene Prosecco Superiore Brut 2024",
+    "vivinoUrl": "https://www.vivino.com/en/mongarda-valdobbiadene-prosecco-superiore-brut/w/1472027",
+    "confidence": 0.6666666666666666,
+    "query": "prosecco valdobbiadene brut varaschin"
+  },
+  {
+    "id": 100,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Case Paolin Asolo Prosecco Superiore Brut N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/case-paolin-asolo-prosecco-superiore-brut/w/1852702",
+    "confidence": 0.6153846153846154,
+    "query": "prosecco asolo superiore brut borgo"
+  },
+  {
+    "id": 101,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Mongarda Valdobbiadene Prosecco Superiore Brut 2024",
+    "vivinoUrl": "https://www.vivino.com/en/mongarda-valdobbiadene-prosecco-superiore-brut/w/1472027",
+    "confidence": 0.8,
+    "query": "prosecco valdobbiadene superiore brut borgo"
+  },
+  {
+    "id": 102,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "TreCase Prosecco Treviso Extra Dry N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/trecase-prosecco-treviso-extra-dry/w/2794223",
+    "confidence": 0.6666666666666666,
+    "query": "prosecco treviso extra dry hikkih"
+  },
+  {
+    "id": 103,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Illumination Sauvignon Blanc 2024",
+    "vivinoUrl": "https://www.vivino.com/en/illumination-sauvignon-blanc/w/1129841",
+    "confidence": 0.7666666666666666,
+    "query": "sauvignon blanc inthaba"
+  },
+  {
+    "id": 104,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 105,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Pine Ridge Chenin Blanc - Viognier 2025",
+    "vivinoUrl": "https://www.vivino.com/en/pine-ridge-chenin-blanc-viognier/w/3529",
+    "confidence": 0.6666666666666666,
+    "query": "chardonnay - chenin blanc - viognier inthaba"
+  },
+  {
+    "id": 106,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2222222222222222,
+    "query": "mâcon-villages „les burdines” collin bourisset"
+  },
+  {
+    "id": 107,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Vietti Arneis Roero 2024",
+    "vivinoUrl": "https://www.vivino.com/en/vietti-arneis-roero/w/77438",
+    "confidence": 0.9,
+    "query": "roero arneis"
+  },
+  {
+    "id": 108,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 109,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "lugana corte allodola"
+  },
+  {
+    "id": 110,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Markus Molitor Wehlener Klosterberg Pinot Blanc 2020",
+    "vivinoUrl": "https://www.vivino.com/en/markus-molitor-wehlener-klosterberg-pinot-blanc/w/1144487",
+    "confidence": 0.6454545454545454,
+    "query": "sauvignon blanc „m” markus molitor"
+  },
+  {
+    "id": 111,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Bodegas Godelia Godelia Godello 2020",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-godelia-godelia-godello/w/6737608",
+    "confidence": 0.7666666666666666,
+    "query": "godello bodegas vionta"
+  },
+  {
+    "id": 112,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Vionta Albariño 2024",
+    "vivinoUrl": "https://www.vivino.com/en/vionta-albarino/w/1170602",
+    "confidence": 0.9,
+    "query": "albariño bodegas vionta"
+  },
+  {
+    "id": 113,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Prosecco Millesimato Extra Dry 2024",
+    "vivinoUrl": "https://www.vivino.com/en/mille-168009-prosecco-millesimato-extra-dry/w/1646484",
+    "confidence": 0.75,
+    "query": "prosecco extra dry perlino"
+  },
+  {
+    "id": 114,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Monte Real Blanco Fermentado en Barrica 2023",
+    "vivinoUrl": "https://www.vivino.com/en/monte-real-la-rioja-blanco-fermentado-en-barrica/w/5445437",
+    "confidence": 0.6666666666666666,
+    "query": "rioja blanco fermentado en barrica orube"
+  },
+  {
+    "id": 115,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Kaiken Ultra Malbec 2021",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-ultra-malbec/w/71474",
+    "confidence": 0.6666666666666666,
+    "query": "chardonnay ultra kaiken"
+  },
+  {
+    "id": 116,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "MadFish Sauvignon Blanc Sémillon 2024",
+    "vivinoUrl": "https://www.vivino.com/en/madfish-sauvignon-blanc-semillon/w/1503014",
+    "confidence": 0.5444444444444444,
+    "query": "sauvignon blanc semillón “estate” kaiken"
+  },
+  {
+    "id": 117,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "müller-thurgau “bodzilla\""
+  },
+  {
+    "id": 118,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "prosecco brut “cuvee 1821” zonin"
+  },
+  {
+    "id": 119,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Peay Estate Chardonnay 2020",
+    "vivinoUrl": "https://www.vivino.com/en/peay-estate-chardonnay/w/1126207",
+    "confidence": 0.7666666666666666,
+    "query": "chardonnay pareto's estate"
+  },
+  {
+    "id": 120,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "District 7 Chardonnay 2023",
+    "vivinoUrl": "https://www.vivino.com/en/district-7-chardonnay/w/2293158",
+    "confidence": 0.9571428571428571,
+    "query": "chardonnay monterey district 7"
+  },
+  {
+    "id": 121,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Shvo Vineyards Chenin Blanc 2022",
+    "vivinoUrl": "https://www.vivino.com/en/shvo-chenin-blanc/w/2810613",
+    "confidence": 0.75,
+    "query": "chenin blanc lutzville vineyards"
+  },
+  {
+    "id": 122,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Portia Verdejo 2024",
+    "vivinoUrl": "https://www.vivino.com/en/portia-verdejo-rueda/w/6262524",
+    "confidence": 1,
+    "query": "verdejo portia"
+  },
+  {
+    "id": 123,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Santa Margherita Pinot Grigio 2024",
+    "vivinoUrl": "https://www.vivino.com/en/santa-margherita-pinot-grigio/w/1184502",
+    "confidence": 1,
+    "query": "pinot grigio santa margherita"
+  },
+  {
+    "id": 124,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Montes Classic Series / Reserva Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/montes-classic-series-reserva-chardonnay-central-valley-white-wine/w/1151903",
+    "confidence": 0.7666666666666666,
+    "query": "chardonnay reserva montes"
+  },
+  {
+    "id": 125,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "à la Carte Pinot Noir 2022",
+    "vivinoUrl": "https://www.vivino.com/en/la-carte-pinot-noir-north-coast/w/5863211",
+    "confidence": 0.5444444444444444,
+    "query": "pinot bianco la viarte"
+  },
+  {
+    "id": 126,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Palacio de Bornos Verdejo 2023",
+    "vivinoUrl": "https://www.vivino.com/en/palacio-de-bornos-verdejo/w/1101156",
+    "confidence": 0.9571428571428571,
+    "query": "bornos palacio de bornos"
+  },
+  {
+    "id": 127,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Palacio de Bornos La Caprichosa Verdejo 2023",
+    "vivinoUrl": "https://www.vivino.com/en/palacio-de-bornos-la-caprichosa-verdejo/w/1464339",
+    "confidence": 1,
+    "query": "la caprichosa palacio de bornos"
+  },
+  {
+    "id": 128,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Dr. Loosen Riesling Sekt Extra Dry N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/dr-loosen-riesling-sekt-extra-dry/w/1957914",
+    "confidence": 0.5615384615384615,
+    "query": "riesling extra dry winnica niemczańska"
+  },
+  {
+    "id": 129,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Chappellet Signature Chenin Blanc 2023",
+    "vivinoUrl": "https://www.vivino.com/en/chappellet-signature-chenin-blanc/w/1916479",
+    "confidence": 0.6666666666666666,
+    "query": "chenin blanc signature collection spier"
+  },
+  {
+    "id": 130,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Santa Carolina Reserva Chardonnay 2020",
+    "vivinoUrl": "https://www.vivino.com/en/santa-carolina-reserva-chardonnay/w/1765660",
+    "confidence": 0.6,
+    "query": "chardonay reserva santa alicia"
+  },
+  {
+    "id": 131,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 132,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Rings Riesling 2021",
+    "vivinoUrl": "https://www.vivino.com/en/rings-riesling/w/8582982",
+    "confidence": 0.5,
+    "query": "riesling american wings"
+  },
+  {
+    "id": 133,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "19 Crimes Hard Chard 2021",
+    "vivinoUrl": "https://www.vivino.com/en/nineteen-crimes-hard-chard-south-eastern/w/5650215",
+    "confidence": 0.8571428571428571,
+    "query": "chard 19 crimes"
+  },
+  {
+    "id": 134,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Aresti Reserva Sauvignon Blanc 2025",
+    "vivinoUrl": "https://www.vivino.com/en/aresti-reserva-sauvignon-blanc/w/2279088",
+    "confidence": 0.85,
+    "query": "sauvignon blanc reserva montes"
+  },
+  {
+    "id": 135,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Adega Ponte da Barca Gafa Reserva Alvarinho 2024",
+    "vivinoUrl": "https://www.vivino.com/en/ponte-da-barca-gafa-reserva-alvarinho/w/11351792",
+    "confidence": 0.5,
+    "query": "alvarinho reserva oceanus"
+  },
+  {
+    "id": 136,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "bobal blanco vicente gandia bobal"
+  },
+  {
+    "id": 137,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Fontanassa Gavi del Comune di Gavi 2023",
+    "vivinoUrl": "https://www.vivino.com/en/fontanassa-gavi-del-comune-di-gavi/w/1464135",
+    "confidence": 0.7272727272727273,
+    "query": "gavi del comune di gavi le clivie"
+  },
+  {
+    "id": 138,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Pommery Brut Champagne 1937",
+    "vivinoUrl": "https://www.vivino.com/en/pommery-brut-champagne/w/4139828",
+    "confidence": 0.8571428571428571,
+    "query": "champagne brut royal pommery"
+  },
+  {
+    "id": 139,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Montes Alpha Chardonnay 2023",
+    "vivinoUrl": "https://www.vivino.com/en/montes-montes-alpha-chardonnay-aconcagua-costa-white-wine-v-pnhvt/w/1244627",
+    "confidence": 1,
+    "query": "chardonnay montes alpha"
+  },
+  {
+    "id": 140,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Matua Sauvignon Blanc 2024",
+    "vivinoUrl": "https://www.vivino.com/en/matua-valley-sauvignon-blanc/w/63564",
+    "confidence": 1,
+    "query": "sauvignon blanc matua"
+  },
+  {
+    "id": 141,
+    "status": "matched",
+    "rating": 3.4,
+    "matchName": "Lindeman's Bin 65 Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/lindemans-bin-65-chardonnay/w/2153",
+    "confidence": 0.85,
+    "query": "chardonnay bin 65 lindemans"
+  },
+  {
+    "id": 142,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Golden Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/golden-117858-chardonnay/w/2039687",
+    "confidence": 0.9,
+    "query": "chardonnay golden kaan"
+  },
+  {
+    "id": 143,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Simon Family Estate Golden Ore Sauvignon Blanc 2022",
+    "vivinoUrl": "https://www.vivino.com/en/simon-family-estate-golden-ore-sauvignon-blanc/w/10327272",
+    "confidence": 0.6454545454545454,
+    "query": "sauvignon blanc golden kaan"
+  },
+  {
+    "id": 144,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 145,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Moreau-Naudet Petit Chablis 2023",
+    "vivinoUrl": "https://www.vivino.com/en/moreau-naudet-petit-chablis/w/1976264",
+    "confidence": 0.8,
+    "query": "petit chablis"
+  },
+  {
+    "id": 146,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Freixenet Cordón Negro Gran Seleccion Cava",
+    "vivinoUrl": "https://www.vivino.com/en/freixenet-cordon-negro-gran-seleccion-cava-cava/w/5047",
+    "confidence": 0.5454545454545454,
+    "query": "cava gran cuvee “elyssia” freixenet"
+  },
+  {
+    "id": 147,
+    "status": "matched",
+    "rating": 3.4,
+    "matchName": "Maschio Prosecco Extra Dry N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/maschio-prosecco-extra-dry/w/1224870",
+    "confidence": 0.7272727272727273,
+    "query": "prosecco treviso extra dry maschio"
+  },
+  {
+    "id": 148,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Sanfeletto Conegliano Valdobbiadene Prosecco Superiore Extra Dry N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/sanfeletto-conegliano-valdobbiadene-prosecco-superiore-extra-dry/w/1184417",
+    "confidence": 0.6666666666666666,
+    "query": "prosecco superiore conegliano extra dry maschio"
+  },
+  {
+    "id": 149,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Squealing Pig Marlborough Sauvignon Blanc 2023",
+    "vivinoUrl": "https://www.vivino.com/en/squealing-pig-marlborough-sauvignon-blanc/w/1253552",
+    "confidence": 0.7666666666666666,
+    "query": "sauvignon blanc squeailing pig"
+  },
+  {
+    "id": 150,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Jean Leon Chardonnay Penedès 3055 2018",
+    "vivinoUrl": "https://www.vivino.com/en/jean-leon-chardonnay-penedes-3055/w/1526005",
+    "confidence": 0.7666666666666666,
+    "query": "chardonnay „3055” jean leon"
+  },
+  {
+    "id": 151,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Selbach-Oster Riesling Brut 2019",
+    "vivinoUrl": "https://www.vivino.com/en/selbach-oster-riesling-brut/w/2379742",
+    "confidence": 0.6714285714285714,
+    "query": "riesling brut deidesheimer weinmanufaktur riesling"
+  },
+  {
+    "id": 152,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 153,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Poco a Poco Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/poco-poco-california-chardonnay-mendocino-county/w/4318521",
+    "confidence": 0.5,
+    "query": "chardonnay pócz"
+  },
+  {
+    "id": 154,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Iron Side Chardonnay 2021",
+    "vivinoUrl": "https://www.vivino.com/en/ironside-chardonnay/w/11553604",
+    "confidence": 0.5,
+    "query": "chardonnay “ikon”"
+  },
+  {
+    "id": 155,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 156,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Chanson Chablis 2022",
+    "vivinoUrl": "https://www.vivino.com/en/chanson-chablis/w/1387720",
+    "confidence": 0.6666666666666666,
+    "query": "chablis"
+  },
+  {
+    "id": 157,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Illumination Sauvignon Blanc 2024",
+    "vivinoUrl": "https://www.vivino.com/en/illumination-sauvignon-blanc/w/1129841",
+    "confidence": 0.7666666666666666,
+    "query": "sauvignon blanc haraszthy"
+  },
+  {
+    "id": 158,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Perrier-Jouët Grand Brut Champagne N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/perrier-jouet-grand-brut-champagne/w/79160",
+    "confidence": 0.8,
+    "query": "grand brut champagne perrier-jouët"
+  },
+  {
+    "id": 159,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Beronia Rioja Viura 2019",
+    "vivinoUrl": "https://www.vivino.com/en/beronia-rioja-viura/w/1517255",
+    "confidence": 0.9571428571428571,
+    "query": "rioja viura blanco beronia"
+  },
+  {
+    "id": 160,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Moët & Chandon Brut Rosé Champagne 1980",
+    "vivinoUrl": "https://www.vivino.com/en/moet-chandon-brut-rose-champagne/w/6488423",
+    "confidence": 0.6666666666666666,
+    "query": "moet & chandon champagne brut imperial"
+  },
+  {
+    "id": 161,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.46153846153846156,
+    "query": "piper heidsieck champagne brut sleeve"
+  },
+  {
+    "id": 162,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Kakhuri Gvinis Marani (Кахури Гвинис Марани) Mukuzani Red Dry ( მუკუზანი) 2014",
+    "vivinoUrl": "https://www.vivino.com/en/kakhuri-gvinis-marani-kakhuri-gvinis-marani-mukuzani-red-dry-mukuzani/w/2233956",
+    "confidence": 0.5333333333333333,
+    "query": "kakhuri gvinis marani mukuzani"
+  },
+  {
+    "id": 163,
+    "status": "matched",
+    "rating": 3.1,
+    "matchName": "Jacob's Creek Cabernet Sauvignon 2023",
+    "vivinoUrl": "https://www.vivino.com/en/jacob-s-creek-cabernet-sauvignon/w/2697",
+    "confidence": 0.9888888888888888,
+    "query": "jacob's creek shiraz cabernet sauvignon"
+  },
+  {
+    "id": 164,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Campo Viejo Tempranillo 2022",
+    "vivinoUrl": "https://www.vivino.com/en/campo-viejo-tempranillo/w/1133198",
+    "confidence": 1,
+    "query": "campo viejo tempranillo"
+  },
+  {
+    "id": 165,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 166,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "San Lorenzo Oinos Montepulciano d'Abruzzo Colline Teramane 2019",
+    "vivinoUrl": "https://www.vivino.com/en/san-lorenzo-sugi-oinos-montepulciano-d-abruzzo-colline-teramane/w/1224890",
+    "confidence": 0.5454545454545454,
+    "query": "antonini montepulciano d'abruzzo colline"
+  },
+  {
+    "id": 167,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "24 carati rosso"
+  },
+  {
+    "id": 168,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Produttori Vini Manduria Elegia Primitivo di Manduria Riserva 2021",
+    "vivinoUrl": "https://www.vivino.com/en/produttori-vini-manduria-elegia-primitivo-di-manduria-riserva/w/2136710",
+    "confidence": 0.7666666666666666,
+    "query": "lacrime primitivo di manduria riserva"
+  },
+  {
+    "id": 169,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Piantaferro Primitivo di Manduria 2017",
+    "vivinoUrl": "https://www.vivino.com/en/piantaferro-primitivo-di-manduria/w/1216710",
+    "confidence": 0.85,
+    "query": "lacrime primitivo di manduria"
+  },
+  {
+    "id": 170,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Il Poggio Sangiovese Rubicone 2023",
+    "vivinoUrl": "https://www.vivino.com/en/il-poggio-233397-sangiovese-rubicone/w/1320001",
+    "confidence": 0.6,
+    "query": "enigma sangiovese rubicone apassimento sangiovese"
+  },
+  {
+    "id": 171,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Bodegas Faustino VII Garnacha 2024",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-vii-garnacha/w/9737784",
+    "confidence": 0.9571428571428571,
+    "query": "faustino vii garnacha"
+  },
+  {
+    "id": 172,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Bodegas Faustino Art Collection Cabernet Sauvignon 2021",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-art-collection-cabernet-sauvignon/w/12090377",
+    "confidence": 0.7,
+    "query": "faustino vii cabernet sauvignon"
+  },
+  {
+    "id": 173,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Bodegas Faustino Crianza 2017",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-crianza/w/1142455",
+    "confidence": 0.6666666666666666,
+    "query": "faustino rioja crianza"
+  },
+  {
+    "id": 174,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Zonin Valpolicella Ripasso Superiore 2022",
+    "vivinoUrl": "https://www.vivino.com/en/zonin-valpolicella-ripasso-superiore/w/10309",
+    "confidence": 1,
+    "query": "zonin valpolicella ripasso superiore"
+  },
+  {
+    "id": 175,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Piantaferro Primitivo di Manduria 2017",
+    "vivinoUrl": "https://www.vivino.com/en/piantaferro-primitivo-di-manduria/w/1216710",
+    "confidence": 0.85,
+    "query": "zonin primitivo di manduria"
+  },
+  {
+    "id": 176,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Zonin Amarone della Valpolicella 2020",
+    "vivinoUrl": "https://www.vivino.com/en/zonin-amarone-della-valpolicella/w/10307",
+    "confidence": 1,
+    "query": "zonin amarone della valpolicella"
+  },
+  {
+    "id": 177,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 178,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 179,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 180,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 181,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Montresor Amarone della Valpolicella 2021",
+    "vivinoUrl": "https://www.vivino.com/en/giacomo-montresor-amarone-della-valpolicella/w/75626",
+    "confidence": 1,
+    "query": "amarone della valpolicella montresor"
+  },
+  {
+    "id": 182,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Brigaldara Valpolicella Ripasso Superiore 2019",
+    "vivinoUrl": "https://www.vivino.com/en/brigaldara-valpolicella-ripasso-superiore-valpolicella-ripasso-red-wine-v-52pa7/w/4314678",
+    "confidence": 0.6666666666666666,
+    "query": "valpolicella ripasso superiore crosara montresor"
+  },
+  {
+    "id": 183,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Cloudy Bay Pinot Noir 2023",
+    "vivinoUrl": "https://www.vivino.com/en/cloudy-bay-pinot-noir/w/18980",
+    "confidence": 1,
+    "query": "cloudy bay pinot noir"
+  },
+  {
+    "id": 184,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Montes Alpha Malbec 2020",
+    "vivinoUrl": "https://www.vivino.com/en/montes-montes-alpha-malbec/w/1390045",
+    "confidence": 1,
+    "query": "montes alpha malbec"
+  },
+  {
+    "id": 185,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Kaiken Ultra Malbec 2021",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-ultra-malbec/w/71474",
+    "confidence": 0.6666666666666666,
+    "query": "merlot ultra kaiken"
+  },
+  {
+    "id": 186,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Marques de Casa Concha Carmenère 2023",
+    "vivinoUrl": "https://www.vivino.com/en/marques-de-casa-concha-carmenere/w/1135113",
+    "confidence": 0.8,
+    "query": "carménère marques de casa concha"
+  },
+  {
+    "id": 187,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Altos Ibéricos Reserva 2017",
+    "vivinoUrl": "https://www.vivino.com/en/altos-ibericos-reserva-rioja/w/5445926",
+    "confidence": 0.75,
+    "query": "rioja reserva altos ibéricos torres"
+  },
+  {
+    "id": 188,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 189,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 190,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Piantaferro Primitivo di Manduria 2017",
+    "vivinoUrl": "https://www.vivino.com/en/piantaferro-primitivo-di-manduria/w/1216710",
+    "confidence": 0.85,
+    "query": "primitivo di manduria tavros"
+  },
+  {
+    "id": 191,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 192,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Andrea Oberto Barbera d'Alba 2018",
+    "vivinoUrl": "https://www.vivino.com/en/azienda-agricola-andrea-oberto-barbera-d-alba/w/1101316",
+    "confidence": 0.6,
+    "query": "barbera d’alba fabio oberto"
+  },
+  {
+    "id": 193,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.36363636363636365,
+    "query": "classique rouge château isolette francja"
+  },
+  {
+    "id": 194,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.14285714285714285,
+    "query": "cuvée 77 château isolette francja"
+  },
+  {
+    "id": 195,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Campo Viejo Tempranillo 2022",
+    "vivinoUrl": "https://www.vivino.com/en/campo-viejo-tempranillo/w/1133198",
+    "confidence": 0.7666666666666666,
+    "query": "tempranillo solar viejo"
+  },
+  {
+    "id": 196,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Solar Viejo Orube Crianza 2018",
+    "vivinoUrl": "https://www.vivino.com/en/solar-viejo-orube-crianza/w/1518048",
+    "confidence": 0.75,
+    "query": "rioja crianza solar viejo"
+  },
+  {
+    "id": 197,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Contrade Negroamaro 2019",
+    "vivinoUrl": "https://www.vivino.com/en/contrade-negroamaro/w/1747878",
+    "confidence": 0.6,
+    "query": "hipster negroamaro negroamaro"
+  },
+  {
+    "id": 198,
+    "status": "matched",
+    "rating": 4.8,
+    "matchName": "MacDonald Cabernet Sauvignon 2019",
+    "vivinoUrl": "https://www.vivino.com/en/macdonald-cabernet-sauvignon/w/2729239",
+    "confidence": 0.7666666666666666,
+    "query": "ds cabernet sauvignon"
+  },
+  {
+    "id": 199,
+    "status": "matched",
+    "rating": 3.3,
+    "matchName": "Vento di Mare Grillo 2024",
+    "vivinoUrl": "https://www.vivino.com/en/vento-di-mare-grillo/w/2693137",
+    "confidence": 0.75,
+    "query": "vento di mare syrah"
+  },
+  {
+    "id": 200,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 201,
+    "status": "matched",
+    "rating": 4.5,
+    "matchName": "Buccella Merlot 2009",
+    "vivinoUrl": "https://www.vivino.com/en/buccella-merlot/w/100716",
+    "confidence": 0.6,
+    "query": "ds merlot merlot"
+  },
+  {
+    "id": 202,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Vento di Mare Nero d'Avola 2024",
+    "vivinoUrl": "https://www.vivino.com/en/vento-di-mare-nero-d-avola/w/4881832",
+    "confidence": 0.9,
+    "query": "vento di mare nero d’avola"
+  },
+  {
+    "id": 203,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "De Stefani DS Raboso 2022",
+    "vivinoUrl": "https://www.vivino.com/en/de-stefani-ds-raboso/w/10983403",
+    "confidence": 0.6714285714285714,
+    "query": "ds raboso pavese"
+  },
+  {
+    "id": 204,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Idiom Sangiovese 2022",
+    "vivinoUrl": "https://www.vivino.com/en/idiom-sangiovese/w/1243226",
+    "confidence": 0.6,
+    "query": "hacker sangiovese sangiovese"
+  },
+  {
+    "id": 205,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 206,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 207,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 208,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Casa Ferreirinha Papa Figos Douro 2023",
+    "vivinoUrl": "https://www.vivino.com/en/casa-ferreirinha-papa-figos-douro/w/1650763",
+    "confidence": 0.8,
+    "query": "casa ferreirinha papa figos tinto"
+  },
+  {
+    "id": 209,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 210,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "salcuta feteasca neagra"
+  },
+  {
+    "id": 211,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 212,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 213,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Campo Viejo Gran Reserva 2017",
+    "vivinoUrl": "https://www.vivino.com/en/campo-viejo-gran-reserva-rioja/w/76786",
+    "confidence": 0.8888888888888888,
+    "query": "rioja gran reserva campo viejo"
+  },
+  {
+    "id": 214,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Campo Viejo Reserva 2019",
+    "vivinoUrl": "https://www.vivino.com/en/campo-viejo-reserva/w/1163217",
+    "confidence": 0.8571428571428571,
+    "query": "rioja reserva campo viejo"
+  },
+  {
+    "id": 215,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Mayer Tempranillo 2021",
+    "vivinoUrl": "https://www.vivino.com/en/mayer-yarra-valley-tempranillo/w/10503702",
+    "confidence": 0.6,
+    "query": "tempranillo valdubón tempranillo"
+  },
+  {
+    "id": 216,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Catania Crianza Ribera del Duero 2016",
+    "vivinoUrl": "https://www.vivino.com/en/catania-crianza-ribera-del-duero/w/1190056",
+    "confidence": 0.8,
+    "query": "ribera del duero crianza valdubón"
+  },
+  {
+    "id": 217,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.46153846153846156,
+    "query": "vi de guarda mas de subira"
+  },
+  {
+    "id": 218,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Ontañón Rioja Crianza 2020",
+    "vivinoUrl": "https://www.vivino.com/en/ontanon-rioja-crianza/w/1271833",
+    "confidence": 0.6666666666666666,
+    "query": "rioja crianza orube"
+  },
+  {
+    "id": 219,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Baigorri Rioja Garnacha 2018",
+    "vivinoUrl": "https://www.vivino.com/en/baigorri-rioja-garnacha/w/1382857",
+    "confidence": 0.6666666666666666,
+    "query": "rioja garnacha orube"
+  },
+  {
+    "id": 220,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Susana Esteban Aventura Tinto 2024",
+    "vivinoUrl": "https://www.vivino.com/en/pt-susana-esteban-aventura-tinto/w/1758968",
+    "confidence": 0.5714285714285714,
+    "query": "susana sempre tinto"
+  },
+  {
+    "id": 221,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 222,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 223,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 224,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Quinta da Devesa Touriga Nacional Superior 2020",
+    "vivinoUrl": "https://www.vivino.com/en/quinta-da-devesa-touriga-nacional-superior/w/9350165",
+    "confidence": 0.8272727272727273,
+    "query": "touriga nacional quinta da plansel"
+  },
+  {
+    "id": 225,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "vale barqueiros tinto"
+  },
+  {
+    "id": 226,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Guillemot-Michel Retour à la Terre 2022",
+    "vivinoUrl": "https://www.vivino.com/en/guillemot-michel-retour-a-la-terre/w/7350187",
+    "confidence": 0.5,
+    "query": "la terre katarzyna"
+  },
+  {
+    "id": 227,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.30000000000000004,
+    "query": "le voyage katarzyna cabernet franc"
+  },
+  {
+    "id": 228,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Sanssouci Le Rouge 2021",
+    "vivinoUrl": "https://www.vivino.com/en/sanssouci-le-rouge/w/7640538",
+    "confidence": 0.6666666666666666,
+    "query": "le rouge katarzyna"
+  },
+  {
+    "id": 229,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "cabernet “select” koblevo"
+  },
+  {
+    "id": 230,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "merlot “select” koblevo"
+  },
+  {
+    "id": 231,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Paolo Conterno Ginestra Riserva Barolo 2013",
+    "vivinoUrl": "https://www.vivino.com/en/paolo-conterno-ginestra-riserva-barolo/w/738520",
+    "confidence": 0.6,
+    "query": "barolo ginestra riserva cascina chicco"
+  },
+  {
+    "id": 232,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Cascina Chicco Barolo Rocche di Castelletto 2007",
+    "vivinoUrl": "https://www.vivino.com/en/cascina-chicco-barolo-rocche-di-castelletto/w/1225779",
+    "confidence": 0.6666666666666666,
+    "query": "barolo “rocche di castelletto” cascina chicco"
+  },
+  {
+    "id": 233,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Capichera Liànti 2022",
+    "vivinoUrl": "https://www.vivino.com/en/capichera-lianti/w/1278319",
+    "confidence": 1,
+    "query": "capichera liànti"
+  },
+  {
+    "id": 234,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 235,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Cantina di Verona Terre di Verona Valpolicella Ripasso 2022",
+    "vivinoUrl": "https://www.vivino.com/en/it-cantina-di-verona-terre-di-verona-valpolicella-ripasso/w/14988",
+    "confidence": 0.7272727272727273,
+    "query": "valpolicella ripasso cantina di negrar"
+  },
+  {
+    "id": 236,
+    "status": "matched",
+    "rating": 4.5,
+    "matchName": "Allegrini Amarone della Valpolicella Classico 1999",
+    "vivinoUrl": "https://www.vivino.com/en/allegrini-amarone-della-valpolicella-classico/w/8195",
+    "confidence": 0.8,
+    "query": "amarone della valpolicella classico vivaldi"
+  },
+  {
+    "id": 237,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Trullo di Pezza Mezzapezza Primitivo Salento 2021",
+    "vivinoUrl": "https://www.vivino.com/en/trullo-di-pezza-mezzapezza-primitivo-salento/w/4131758",
+    "confidence": 0.6666666666666666,
+    "query": "aglianico salento “scarfoglio\" trullo di pezza"
+  },
+  {
+    "id": 238,
+    "status": "matched",
+    "rating": 3.3,
+    "matchName": "Cantina di Castelnuovo del Garda Merlot - Corvina 2022",
+    "vivinoUrl": "https://www.vivino.com/en/cantina-di-castelnuovo-del-garda-veneto-merlot-corvina/w/2812732",
+    "confidence": 0.6,
+    "query": "corvina cantina di negrar"
+  },
+  {
+    "id": 239,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Domini Veneti Marco Polo Appassimento Rosso 2021",
+    "vivinoUrl": "https://www.vivino.com/en/domini-veneti-marco-polo-appassimento-rosso/w/8244674",
+    "confidence": 0.6666666666666666,
+    "query": "appassimento domini veneti"
+  },
+  {
+    "id": 240,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Covalli Barbera d’Asti Superiore 2023",
+    "vivinoUrl": "https://www.vivino.com/en/covalli-barbera-d-asti-superiore/w/11100572",
+    "confidence": 0.6714285714285714,
+    "query": "barbera d’asti dogliotti"
+  },
+  {
+    "id": 241,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 242,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 243,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Botromagno Nero di Troia 2024",
+    "vivinoUrl": "https://www.vivino.com/en/botromagno-nero-di-troia/w/1159509",
+    "confidence": 0.7,
+    "query": "nero di troia 70 cantine falcone nero di troia"
+  },
+  {
+    "id": 244,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "primitivo 70 cantine falcone primitivo"
+  },
+  {
+    "id": 245,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Penfolds Bin 28 Shiraz 2011",
+    "vivinoUrl": "https://www.vivino.com/en/penfolds-bin-28-shiraz-south-australia/w/1244",
+    "confidence": 1,
+    "query": "shiraz bin 28 penfolds"
+  },
+  {
+    "id": 246,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.1,
+    "query": "badagoni mukuzani saperavi"
+  },
+  {
+    "id": 247,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Porta Cabernet Sauvignon Reserva 2025",
+    "vivinoUrl": "https://www.vivino.com/en/porta-cabernet-sauvignon-reserva/w/1139520",
+    "confidence": 0.85,
+    "query": "cabernet sauvignon porta cima"
+  },
+  {
+    "id": 248,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Santa Rita 120 Reserva Especial Pinot Noir 2023",
+    "vivinoUrl": "https://www.vivino.com/en/santa-rita-onehundredtwenty-reserva-especial-pinot-noir-aconcagua-valley/w/2361514",
+    "confidence": 0.6666666666666666,
+    "query": "carménère reserva especial santa rita"
+  },
+  {
+    "id": 249,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 250,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 251,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Outpost Zinfandel 2005",
+    "vivinoUrl": "https://www.vivino.com/en/outpost-wines-zinfandel/w/1198916",
+    "confidence": 0.6,
+    "query": "zinfandel passiamo zinfandel"
+  },
+  {
+    "id": 252,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Cono Sur Bicicleta Reserva Unoaked Chardonnay 2024",
+    "vivinoUrl": "https://www.vivino.com/en/cono-sur-bicicleta-reserva-unoaked-chardonnay-central-valley/w/6467244",
+    "confidence": 0.5454545454545454,
+    "query": "carménere reserva especial cono sur"
+  },
+  {
+    "id": 253,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Cono Sur Bicicleta Reserva Unoaked Chardonnay 2024",
+    "vivinoUrl": "https://www.vivino.com/en/cono-sur-bicicleta-reserva-unoaked-chardonnay-central-valley/w/6467244",
+    "confidence": 0.5454545454545454,
+    "query": "merlot reserva especial cono sur"
+  },
+  {
+    "id": 254,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "single vineyard carménère “28” cono sur"
+  },
+  {
+    "id": 255,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Bussoletti Leonardo Brecciaro Ciliegiolo di Narni 2016",
+    "vivinoUrl": "https://www.vivino.com/en/bussoletti-leonardo-brecciaro-ciliegiolo-di-narni/w/1283612",
+    "confidence": 0.6,
+    "query": "ciliegiolo narni"
+  },
+  {
+    "id": 256,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2857142857142857,
+    "query": "montelouro tinto portugalia"
+  },
+  {
+    "id": 257,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Trediberri Langhe Nebbiolo 2024",
+    "vivinoUrl": "https://www.vivino.com/en/trediberri-langhe-nebbiolo/w/1413868",
+    "confidence": 0.6714285714285714,
+    "query": "langhe nebbiolo borgo lame nebbiolo"
+  },
+  {
+    "id": 258,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Zeni Lealbere Teroldego Rotaliano 2004",
+    "vivinoUrl": "https://www.vivino.com/en/zeni-trentino-lealbere-teroldego-rotaliano/w/1147573",
+    "confidence": 0.6714285714285714,
+    "query": "teroldego rotaliano mezzacorona"
+  },
+  {
+    "id": 259,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Saracco Pinot Nero 2023",
+    "vivinoUrl": "https://www.vivino.com/en/saracco-paolo-pinot-nero/w/20812",
+    "confidence": 0.7666666666666666,
+    "query": "pinot nero mezzacorona"
+  },
+  {
+    "id": 260,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "montepulciano d’abruzzo sensi"
+  },
+  {
+    "id": 261,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 262,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 263,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Alcesti Narké dei Poeti Nero d’Avola - Cabernet Sauvignon 2023",
+    "vivinoUrl": "https://www.vivino.com/en/alcesti-narke-dei-poeti-nero-d-avola-cabernet-sauvignon/w/1210840",
+    "confidence": 0.6882352941176471,
+    "query": "nero d’avola - cabernet sauvignon rosso di notte cabernet sauvignon"
+  },
+  {
+    "id": 264,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Domaine de Chevalier Rosé de Chevalier 2021",
+    "vivinoUrl": "https://www.vivino.com/en/domaine-de-chevalier-rose-de-chevalier/w/1238950",
+    "confidence": 0.8571428571428571,
+    "query": "domaine de chevalier"
+  },
+  {
+    "id": 265,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Lascombes Chevalier de Lascombes Margaux 2022",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-lascombes-chevalier-de-lascombes-margaux/w/80046",
+    "confidence": 0.75,
+    "query": "chevalier de lascombes"
+  },
+  {
+    "id": 266,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Pont de Chevalier Chardonnay 2020",
+    "vivinoUrl": "https://www.vivino.com/en/pont-de-chevalier-chardonnay/w/1408439",
+    "confidence": 0.5714285714285714,
+    "query": "l’esprit de chevalier"
+  },
+  {
+    "id": 267,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "château malartic lagravière cabernet sauvignon"
+  },
+  {
+    "id": 268,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Malartic-Lagravière Le Comte de Malartic Pessac-Léognan Blanc 2020",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-malartic-lagraviere-le-comte-de-malartic-pessac-leognan-blanc/w/7505237",
+    "confidence": 0.6666666666666666,
+    "query": "le comte de malartic"
+  },
+  {
+    "id": 269,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Château Dauzac Aurore de Dauzac Margaux 2021",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-dauzac-aurore-de-dauzac-margaux/w/3889868",
+    "confidence": 0.5714285714285714,
+    "query": "château dauzac"
+  },
+  {
+    "id": 270,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 271,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Cafaggio Chianti Classico 2023",
+    "vivinoUrl": "https://www.vivino.com/en/cafaggio-chianti-classico/w/13795",
+    "confidence": 1,
+    "query": "chianti classico cafaggio"
+  },
+  {
+    "id": 272,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 273,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 274,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 275,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Kaiken Indómito Malbec 2022",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-indomito-malbec/w/9691750",
+    "confidence": 1,
+    "query": "kaiken indómito malbec"
+  },
+  {
+    "id": 276,
+    "status": "matched",
+    "rating": 4.5,
+    "matchName": "Caladan Cabernet Franc 2022",
+    "vivinoUrl": "https://www.vivino.com/en/caladan-cabernet-franc/w/7615253",
+    "confidence": 0.6714285714285714,
+    "query": "kaiken indómito cabernet franc cabernet franc"
+  },
+  {
+    "id": 277,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Château Lynch-Moussas Bordeaux 2018",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-lynch-moussas-bordeaux/w/9383847",
+    "confidence": 0.8,
+    "query": "château lynch-moussas"
+  },
+  {
+    "id": 278,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Château d'Arsac Kid d’Arsac Margaux 2022",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-d-arsac-kid-d-arsac-margaux/w/9394477",
+    "confidence": 0.5714285714285714,
+    "query": "château d’arsac"
+  },
+  {
+    "id": 279,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Wirra Wirra RSW Shiraz 2001",
+    "vivinoUrl": "https://www.vivino.com/en/wirra-wirra-rsw-shiraz/w/1379373",
+    "confidence": 0.5714285714285714,
+    "query": "grenache - shiraz wirra wirra"
+  },
+  {
+    "id": 280,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "merlot „three rocks”"
+  },
+  {
+    "id": 281,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 282,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "No Curfew Cabernet Sauvignon 2023",
+    "vivinoUrl": "https://www.vivino.com/en/no-curfew-cabernet-sauvignon/w/4925843",
+    "confidence": 0.7666666666666666,
+    "query": "cabernet sauvignon „cabernario no 8”"
+  },
+  {
+    "id": 283,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Domaine des Tourelles Rouge 2023",
+    "vivinoUrl": "https://www.vivino.com/en/domaine-des-tourelles-bekaa-valley-rouge/w/1940545",
+    "confidence": 0.5714285714285714,
+    "query": "château des tourelles"
+  },
+  {
+    "id": 284,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Château Moulin de Gassiot Bordeaux 2020",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-moulin-de-gassiot-bordeaux/w/1979518",
+    "confidence": 0.6666666666666666,
+    "query": "château moulin de taffard"
+  },
+  {
+    "id": 285,
+    "status": "matched",
+    "rating": 4.6,
+    "matchName": "Olivier Bernstein Chambertin Grand Cru 2017",
+    "vivinoUrl": "https://www.vivino.com/en/olivier-bernstein-chambertin-grand-cru/w/3992469",
+    "confidence": 0.6,
+    "query": "château olivier grand cru classé"
+  },
+  {
+    "id": 286,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Louis Latour Bourgogne Gamay 2023",
+    "vivinoUrl": "https://www.vivino.com/en/louis-latour-bourgogne-gamay/w/1442622",
+    "confidence": 0.6,
+    "query": "bourgogne gamay collin bourisset gamay"
+  },
+  {
+    "id": 287,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Cabriz Dão Reserva 2018",
+    "vivinoUrl": "https://www.vivino.com/en/cabriz-dao-reserva/w/1148718",
+    "confidence": 1,
+    "query": "dão reserva cabriz"
+  },
+  {
+    "id": 288,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4444444444444444,
+    "query": "gigondas reserve des fustiers"
+  },
+  {
+    "id": 289,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Château de Panigon Médoc 2019",
+    "vivinoUrl": "https://www.vivino.com/en/panigon-medoc/w/1219880",
+    "confidence": 0.6666666666666666,
+    "query": "château panigon"
+  },
+  {
+    "id": 290,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Château German Castillon - Côtes de Bordeaux 2020",
+    "vivinoUrl": "https://www.vivino.com/en/german-castillon-cotes-de-bordeaux/w/1225666",
+    "confidence": 0.9230769230769231,
+    "query": "château german castillon côtes de bordeaux"
+  },
+  {
+    "id": 291,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Château de Landiras Graves 2022",
+    "vivinoUrl": "https://www.vivino.com/en/fr-landiras-graves/w/2145687",
+    "confidence": 1,
+    "query": "château de landiras graves"
+  },
+  {
+    "id": 292,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.36363636363636365,
+    "query": "volaverunt vino de pago aylés"
+  },
+  {
+    "id": 293,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Château Fontarèche Cuvée Tradition Rosé 2024",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-fontareche-cuvee-tradition-rose/w/1707443",
+    "confidence": 0.6666666666666666,
+    "query": "cuvée tradition château isolette"
+  },
+  {
+    "id": 294,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "primitivo “giro” fantini"
+  },
+  {
+    "id": 295,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 296,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Burgo Viejo Rioja Reserva 2020",
+    "vivinoUrl": "https://www.vivino.com/en/burgo-viejo-rioja-reserva/w/1180830",
+    "confidence": 0.75,
+    "query": "rioja reserva solar viejo"
+  },
+  {
+    "id": 297,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Imperial Rioja Reserva 2020",
+    "vivinoUrl": "https://www.vivino.com/en/es-imperial-rioja-reserva/w/1137169",
+    "confidence": 0.6666666666666666,
+    "query": "rioja reserva orube"
+  },
+  {
+    "id": 298,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 299,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Montes Classic Series / Reserva Merlot 2021",
+    "vivinoUrl": "https://www.vivino.com/en/montes-classic-series-reserva-merlot-central-valley/w/1268490",
+    "confidence": 0.9,
+    "query": "merlot classic series montes"
+  },
+  {
+    "id": 300,
+    "status": "matched",
+    "rating": 4.7,
+    "matchName": "Marqués de Murrieta Castillo Ygay Gran Reserva Especial Blanco 1986",
+    "vivinoUrl": "https://www.vivino.com/en/marques-de-murrieta-castillo-ygay-gran-reserva-especial-blanco/w/5177761",
+    "confidence": 0.5333333333333333,
+    "query": "merlot gran reserva castillo de molina"
+  },
+  {
+    "id": 301,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Terroir Cabernet Sauvignon 2022",
+    "vivinoUrl": "https://www.vivino.com/en/terroir-cabernet-sauvignon/w/1262489",
+    "confidence": 0.85,
+    "query": "cabernet sauvignon terroir series kaiken"
+  },
+  {
+    "id": 302,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Trapiche Terroir Series Ambrosia Malbec 2018",
+    "vivinoUrl": "https://www.vivino.com/en/trapiche-terroir-series-ambrosia-malbec/w/2326395",
+    "confidence": 0.7666666666666666,
+    "query": "malbec terroir series kaiken"
+  },
+  {
+    "id": 303,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Château Larrivet Haut-Brion Pessac-Léognan 2016",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-larrivet-haut-brion-pessac-leognan/w/81907",
+    "confidence": 0.6666666666666666,
+    "query": "château larrivet haut-brion pessac- léognan"
+  },
+  {
+    "id": 304,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.18181818181818182,
+    "query": "apogeo de apalta dos almas"
+  },
+  {
+    "id": 305,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Aresti Trisquel Gran Reserva Red Blend 2021",
+    "vivinoUrl": "https://www.vivino.com/en/aresti-trisquel-gran-reserva-red-blend/w/6887290",
+    "confidence": 0.5454545454545454,
+    "query": "gran reserva red dos almas"
+  },
+  {
+    "id": 306,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "District 7 Cabernet Sauvignon 2018",
+    "vivinoUrl": "https://www.vivino.com/en/district-7-cabernet-sauvignon/w/2246001",
+    "confidence": 0.9888888888888888,
+    "query": "cabernet sauvignon monterey district 7"
+  },
+  {
+    "id": 307,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 308,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4444444444444444,
+    "query": "château dassault"
+  },
+  {
+    "id": 309,
+    "status": "matched",
+    "rating": 4.4,
+    "matchName": "Matthews Reserve Merlot 2021",
+    "vivinoUrl": "https://www.vivino.com/en/matthews-reserve-merlot/w/7182896",
+    "confidence": 0.7666666666666666,
+    "query": "merlot reserve artan"
+  },
+  {
+    "id": 310,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Domaines Philippe Porcheron Clos Margalaine Margaux 2021",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-marojallia-clos-margalaine-margaux/w/1219699",
+    "confidence": 0.5,
+    "query": "clos margalaine"
+  },
+  {
+    "id": 311,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Marquis de Terme Margaux (Grand Cru Classé) 2016",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-marquis-de-terme-margaux-grand-cru-classe/w/79272",
+    "confidence": 0.6666666666666666,
+    "query": "château marquis de terme"
+  },
+  {
+    "id": 312,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Château Corbin Saint-Émilion Grand Cru (Grand Cru Classé) 2018",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-corbin-saint-emilion-grand-cru-grand-cru-classe/w/1158243",
+    "confidence": 0.6,
+    "query": "château grand corbin"
+  },
+  {
+    "id": 313,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Kanonkop Pinotage 2022",
+    "vivinoUrl": "https://www.vivino.com/en/kanonkop-pinotage/w/56164",
+    "confidence": 0.6,
+    "query": "pinotage lutzville pinotage"
+  },
+  {
+    "id": 314,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 315,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "shiraz credo rpa"
+  },
+  {
+    "id": 316,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 317,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Von Winning Pinot Noir Rosé 2024",
+    "vivinoUrl": "https://www.vivino.com/en/von-winning-pinot-noir-rose-pfalz/w/5463449",
+    "confidence": 0.5444444444444444,
+    "query": "pinot noir winnica niemczańska"
+  },
+  {
+    "id": 318,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.1,
+    "query": "shiraz-cabernet rawson’s retreat"
+  },
+  {
+    "id": 319,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Santa Ema Gran Reserva Merlot 2023",
+    "vivinoUrl": "https://www.vivino.com/en/santa-ema-gran-reserva-merlot/w/1171810",
+    "confidence": 0.7666666666666666,
+    "query": "merlot reserva santa alicia"
+  },
+  {
+    "id": 320,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2222222222222222,
+    "query": "syrah reserva santa alicia"
+  },
+  {
+    "id": 321,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2222222222222222,
+    "query": "pinotage signature collection spier pinotage"
+  },
+  {
+    "id": 322,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 323,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Santa Julia Reserva Cabernet Sauvignon 2022",
+    "vivinoUrl": "https://www.vivino.com/en/santa-julia-reserva-cabernet-sauvignon/w/1519678",
+    "confidence": 0.9,
+    "query": "cabernet sauvignon reserva santa alicia"
+  },
+  {
+    "id": 324,
+    "status": "matched",
+    "rating": 4.3,
+    "matchName": "Montes Alpha M 2020",
+    "vivinoUrl": "https://www.vivino.com/en/montes-alpha-m/w/1664699",
+    "confidence": 1,
+    "query": "alpha m montes"
+  },
+  {
+    "id": 325,
+    "status": "matched",
+    "rating": 4.4,
+    "matchName": "Montes Folly 2019",
+    "vivinoUrl": "https://www.vivino.com/en/montes-folly/w/71264",
+    "confidence": 1,
+    "query": "montes folly"
+  },
+  {
+    "id": 326,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.25,
+    "query": "château roche-lalande „la croix”"
+  },
+  {
+    "id": 327,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "château d’argan"
+  },
+  {
+    "id": 328,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Château Bechereau Lalande de Pomerol 2022",
+    "vivinoUrl": "https://www.vivino.com/en/bechereau-lalande-de-pomerol/w/1361647",
+    "confidence": 0.5,
+    "query": "l’abeille de lalande"
+  },
+  {
+    "id": 329,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Baron de Ley Blanco 2023",
+    "vivinoUrl": "https://www.vivino.com/en/baron-de-ley-blanco/w/21582",
+    "confidence": 0.5714285714285714,
+    "query": "baron de lestac"
+  },
+  {
+    "id": 330,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Aney Haut-Médoc 2015",
+    "vivinoUrl": "https://www.vivino.com/en/aney-haut-medoc/w/1620154",
+    "confidence": 0.8,
+    "query": "château aney"
+  },
+  {
+    "id": 331,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Château Pey de Pont Médoc 2016",
+    "vivinoUrl": "https://www.vivino.com/en/pey-de-pont-medoc/w/1175037",
+    "confidence": 0.6666666666666666,
+    "query": "château pey de pont (médoc cru bourgeois)"
+  },
+  {
+    "id": 332,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Beau-Site Saint-Estèphe 2019",
+    "vivinoUrl": "https://www.vivino.com/en/beau-site-saint-estephe/w/98074",
+    "confidence": 0.8,
+    "query": "château beau-site"
+  },
+  {
+    "id": 333,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.2857142857142857,
+    "query": "esprit des baptistins"
+  },
+  {
+    "id": 334,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Montes Alpha Syrah 2022",
+    "vivinoUrl": "https://www.vivino.com/en/montes-montes-alpha-syrah-colchagua-valley-red-wine/w/71334",
+    "confidence": 1,
+    "query": "syrah alpha montes"
+  },
+  {
+    "id": 335,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 336,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.47058823529411764,
+    "query": "côtes de beaune cellier de saint jean haut"
+  },
+  {
+    "id": 337,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "moulin-à-vent collin bourisset"
+  },
+  {
+    "id": 338,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Jorjão Reserva Malbec 2024",
+    "vivinoUrl": "https://www.vivino.com/en/jorjao-reserva-malbec/w/7706813",
+    "confidence": 0.7666666666666666,
+    "query": "malbec reserva montes"
+  },
+  {
+    "id": 339,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 340,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "19 Crimes Snoop Cali Red 2023",
+    "vivinoUrl": "https://www.vivino.com/en/nineteen-crimes-snoop-cali-red/w/8546714",
+    "confidence": 0.6666666666666666,
+    "query": "cali red by snoop"
+  },
+  {
+    "id": 341,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Kaiken Malbec 2020",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-malbec/w/1426244",
+    "confidence": 0.9,
+    "query": "malbec especial kaiken"
+  },
+  {
+    "id": 342,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.35,
+    "query": "cabernet-shiraz turtle dreaming cabernet sauvignon"
+  },
+  {
+    "id": 343,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Renwood Reserve Zinfandel 2019",
+    "vivinoUrl": "https://www.vivino.com/en/renwood-winery-reserve-zinfandel/w/1446538",
+    "confidence": 0.7666666666666666,
+    "query": "zinfandel reserve mauro"
+  },
+  {
+    "id": 344,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Varvaglione 12 e Mezzo Primitivo del Salento 2022",
+    "vivinoUrl": "https://www.vivino.com/en/varvaglione-twelve-e-mezzo-primitivo-del-salento/w/1454761",
+    "confidence": 0.6,
+    "query": "primitivo del salento alberello mauro"
+  },
+  {
+    "id": 345,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 346,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 347,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 348,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "carménère agua santa"
+  },
+  {
+    "id": 349,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "amarone almorano"
+  },
+  {
+    "id": 350,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Acinum Valpolicella Ripasso 2017",
+    "vivinoUrl": "https://www.vivino.com/en/acinum-valpolicella-ripasso/w/3943652",
+    "confidence": 0.6666666666666666,
+    "query": "valpolicella ripasso almorano"
+  },
+  {
+    "id": 351,
+    "status": "matched",
+    "rating": 3.7,
+    "matchName": "Bodegas Faustino VII Tempranillo 2022",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-faustino-vii-tempranillo/w/1129392",
+    "confidence": 0.9571428571428571,
+    "query": "faustino vii bodegas faustino"
+  },
+  {
+    "id": 352,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Bodegas Aragonesas Coto de Hayas Garnacha Centenaria 2023",
+    "vivinoUrl": "https://www.vivino.com/en/bodegas-aragonesas-coto-de-hayas-garnacha-centenaria/w/1168436",
+    "confidence": 0.6454545454545454,
+    "query": "garnacha „cosos” bodegas aragonesas"
+  },
+  {
+    "id": 353,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Kaiken Cabernet Sauvignon 2019",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-cabernet-sauvignon/w/1287475",
+    "confidence": 0.9571428571428571,
+    "query": "cabernet sauvignon „ultra” kaiken"
+  },
+  {
+    "id": 354,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.1,
+    "query": "ermitage bock cabernet franc"
+  },
+  {
+    "id": 355,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Montes Alpha Cabernet Sauvignon 2022",
+    "vivinoUrl": "https://www.vivino.com/en/montes-montes-alpha-cabernet-sauvignon/w/71294",
+    "confidence": 1,
+    "query": "cabernet sauvignon alpha montes"
+  },
+  {
+    "id": 356,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Montes Alpha Pinot Noir 2022",
+    "vivinoUrl": "https://www.vivino.com/en/montes-montes-alpha-pinot-noir/w/1129915",
+    "confidence": 1,
+    "query": "pinot noir alpha montes"
+  },
+  {
+    "id": 357,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Apothic Cab (Cabernet Sauvignon) 2023",
+    "vivinoUrl": "https://www.vivino.com/en/apothic-cab-cabernet-sauvignon-california/w/7629904",
+    "confidence": 0.5714285714285714,
+    "query": "cab apothic wines"
+  },
+  {
+    "id": 358,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Murphy-Goode Cabernet Sauvignon 2022",
+    "vivinoUrl": "https://www.vivino.com/en/murphy-goode-estate-winery-cabernet-sauvignon/w/1863974",
+    "confidence": 0.6714285714285714,
+    "query": "cabernet sauvignon golden kaan"
+  },
+  {
+    "id": 359,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Ben Ami Cabernet Sauvignon 2023",
+    "vivinoUrl": "https://www.vivino.com/en/ben-ami-cabernet-sauvignon/w/1186500",
+    "confidence": 0.5444444444444444,
+    "query": "cabernet sauvignon „bin 45” lindemans"
+  },
+  {
+    "id": 360,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Kaiken Ultra Malbec 2021",
+    "vivinoUrl": "https://www.vivino.com/en/kaiken-ultra-malbec/w/71474",
+    "confidence": 1,
+    "query": "malbec ultra kaiken"
+  },
+  {
+    "id": 361,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "pinotage golden kaan"
+  },
+  {
+    "id": 362,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.25,
+    "query": "shiraz golden kaan"
+  },
+  {
+    "id": 363,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 364,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.4,
+    "query": "shiraz bin 50 lindemans"
+  },
+  {
+    "id": 365,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "San Pedro Epica Reserva Cabernet Sauvignon 2012",
+    "vivinoUrl": "https://www.vivino.com/en/san-pedro-central-valley-epica-reserva-cabernet-sauvignon/w/1255967",
+    "confidence": 0.6714285714285714,
+    "query": "cabernet sauvignon reserve “delirious” 9 lives san pedro cabernet sauvignon"
+  },
+  {
+    "id": 366,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Squealing Pig Marlborough Sauvignon Blanc 2023",
+    "vivinoUrl": "https://www.vivino.com/en/squealing-pig-marlborough-sauvignon-blanc/w/1253552",
+    "confidence": 0.5,
+    "query": "malbec squealing pig"
+  },
+  {
+    "id": 367,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "inferno apothic wines"
+  },
+  {
+    "id": 368,
+    "status": "matched",
+    "rating": 3.8,
+    "matchName": "Apothic Dark (Red Blend) 2022",
+    "vivinoUrl": "https://www.vivino.com/en/apothic-dark-red-blend-california-red-wine-v-nmrtk/w/1868605",
+    "confidence": 0.5714285714285714,
+    "query": "dark apothic wines"
+  },
+  {
+    "id": 369,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Pago del Cielo Celeste Crianza 2022",
+    "vivinoUrl": "https://www.vivino.com/en/pago-del-cielo-celeste-crianza-ribera-del-duero/w/3313942",
+    "confidence": 0.8333333333333334,
+    "query": "ribera del duera crianza celeste pago del cielo"
+  },
+  {
+    "id": 370,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Familia Torres Gran Coronas Reserva Cabernet Sauvignon 2020",
+    "vivinoUrl": "https://www.vivino.com/en/familia-torres-gran-coronas-reserva-cabernet-sauvignon-penedes-red-wine-v-xyohk/w/3129085",
+    "confidence": 0.7153846153846154,
+    "query": "cabernet sauvignon reserva „gran coronas” torres"
+  },
+  {
+    "id": 371,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3222222222222222,
+    "query": "shiraz-cabernet “koonunga hill” penfolds"
+  },
+  {
+    "id": 372,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 373,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3333333333333333,
+    "query": "merlot „onest” vinăria din vale"
+  },
+  {
+    "id": 374,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "napareuli tanadi saperavi"
+  },
+  {
+    "id": 375,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Château Boyd-Cantenac Josephine de Boyd Margaux 2014",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-boyd-cantenac-josephine-de-boyd-margaux/w/1206188",
+    "confidence": 0.5,
+    "query": "château boyd-cantenac"
+  },
+  {
+    "id": 376,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.43333333333333335,
+    "query": "château lespault-martillac cabernet sauvignon"
+  },
+  {
+    "id": 377,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 378,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 379,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 380,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 381,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 382,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.3857142857142857,
+    "query": "chateau marojallia cabernet sauvignon"
+  },
+  {
+    "id": 383,
+    "status": "matched",
+    "rating": 4.6,
+    "matchName": "Château La Conseillante Pomerol 1989",
+    "vivinoUrl": "https://www.vivino.com/en/chateau-la-conseillante-pomerol/w/768733",
+    "confidence": 0.5714285714285714,
+    "query": "château la couspadue"
+  },
+  {
+    "id": 384,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0.1,
+    "query": "mukuzani tanadi saperavi"
+  },
+  {
+    "id": 385,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 386,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 387,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": "morgon collin-bourisset"
+  },
+  {
+    "id": 388,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 389,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Mionetto Prosecco Rosé",
+    "vivinoUrl": "https://www.vivino.com/en/mionetto-prosecco-rose/w/9075586",
+    "confidence": 0.6666666666666666,
+    "query": "ds prosecco rosé"
+  },
+  {
+    "id": 390,
+    "status": "flagged",
+    "rating": null,
+    "matchName": "",
+    "vivinoUrl": "",
+    "confidence": 0,
+    "query": ""
+  },
+  {
+    "id": 391,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Alfred Gratien Brut Rosé Champagne N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/fr-alfred-gratien-brut-rose-champagne/w/1625550",
+    "confidence": 0.8333333333333334,
+    "query": "champagne brut rosé alfred gratien"
+  },
+  {
+    "id": 392,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Santa Julia Brut Rosé N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/santa-julia-brut-rose/w/1150898",
+    "confidence": 0.6,
+    "query": "aqua santa brut rosé"
+  },
+  {
+    "id": 393,
+    "status": "matched",
+    "rating": 4.1,
+    "matchName": "Jeio Prosecco Rosé Millesimato Brut 2023",
+    "vivinoUrl": "https://www.vivino.com/en/desiderio-jeio-prosecco-rose-millesimato-brut/w/8983224",
+    "confidence": 0.5454545454545454,
+    "query": "prosecco treviso rose brut millesimato hikkih"
+  },
+  {
+    "id": 394,
+    "status": "matched",
+    "rating": 3.5,
+    "matchName": "Sumarroca Cava Pinot Noir Brut Rosé 2021",
+    "vivinoUrl": "https://www.vivino.com/en/sumarroca-cava-pinot-noir-brut-rose/w/3142989",
+    "confidence": 0.7666666666666666,
+    "query": "cava brut “elyssia” pinot noir freixenet"
+  },
+  {
+    "id": 395,
+    "status": "matched",
+    "rating": 3.6,
+    "matchName": "Mionetto Prosecco Rosé",
+    "vivinoUrl": "https://www.vivino.com/en/mionetto-prosecco-rose/w/9075586",
+    "confidence": 0.6666666666666666,
+    "query": "prosecco rosé zonin"
+  },
+  {
+    "id": 396,
+    "status": "matched",
+    "rating": 4,
+    "matchName": "Pommery Royal Brut Rosé Champagne N.V.",
+    "vivinoUrl": "https://www.vivino.com/en/pommery-royal-brut-rose-champagne/w/5739877",
+    "confidence": 0.8333333333333334,
+    "query": "champagne brut royal rosé pommery"
+  },
+  {
+    "id": 397,
+    "status": "matched",
+    "rating": 4.2,
+    "matchName": "Piper-Heidsieck Vintage Brut Champagne 2014",
+    "vivinoUrl": "https://www.vivino.com/en/piper-heidsieck-vintage-brut-champagne/w/1987655",
+    "confidence": 0.5,
+    "query": "champagne rosé “sauvage” piper-heidsieck"
+  },
+  {
+    "id": 398,
+    "status": "matched",
+    "rating": 3.9,
+    "matchName": "Collet Rosé Brut Champagne",
+    "vivinoUrl": "https://www.vivino.com/en/collet-rose-brut-champagne/w/1202531",
+    "confidence": 0.75,
+    "query": "bissinger champagne brut rosé"
+  }
+]
