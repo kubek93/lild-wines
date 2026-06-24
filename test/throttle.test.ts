@@ -1,4 +1,4 @@
-import { test, expect, vi } from "vitest";
+import { test, expect } from "vitest";
 import { Throttle } from "../src/core/throttle.js";
 
 test("pauses after perBatch requests", async () => {

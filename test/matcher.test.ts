@@ -26,6 +26,8 @@ test("flags when no candidate clears the threshold", async () => {
   const r = await matchWine(wine, { throttle, search });
   expect(r.status).toBe("flagged");
   expect(r.rating).toBeNull();
+  expect(r.matchName).toBe("");
+  expect(r.vivinoUrl).toBe("");
 });
 
 test("a search that throws on one variant does not abort the match", async () => {

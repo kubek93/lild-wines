@@ -34,7 +34,7 @@ export async function matchWine(wine: Wine, deps: MatchDeps): Promise<Rating> {
   }
   return {
     id: wine.id, status: "flagged", rating: null,
-    matchName: best?.candidate.name ?? "", vivinoUrl: best?.candidate.vivinoUrl ?? "",
+    matchName: "", vivinoUrl: "",
     confidence: best?.score ?? 0, query: best?.query ?? "",
   };
 }
