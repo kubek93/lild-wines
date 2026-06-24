@@ -24,6 +24,12 @@ test("buildSiteData represents flagged wines with null rating", () => {
   expect(data[0].status).toBe("flagged");
 });
 
+test("buildSiteData maps all three category labels", () => {
+  const mk = (category: "white" | "red" | "sparkling") => ({ ...matched, category });
+  const data = JSON.parse(buildSiteData([mk("white"), mk("red"), mk("sparkling")]));
+  expect(data.map((w: { categoryLabel: string }) => w.categoryLabel)).toEqual(["Białe", "Czerwone", "Musujące"]);
+});
+
 test("buildReviewHtml lists flagged wines with search links", () => {
   const html = buildReviewHtml([flagged]);
   expect(html).toContain("Mystery Wine");

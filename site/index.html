@@ -306,7 +306,7 @@
       tbody.innerHTML = list.map((w, i) => {
         const ratingHtml = w.rating != null
           ? `<span class="${ratingClass(w.rating)}"><span class="rating-dot"></span>${w.ratingStr}</span>`
-          : '<span class="rating-none">brak</span>';
+          : '<span class="rating-none">brak oceny</span>';
         const match = w.matchName && w.matchName !== "NO MATCH"
           ? `<div class="match">${escapeHtml(w.matchName)}</div>` : "";
         const links = [
