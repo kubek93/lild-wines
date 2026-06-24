@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Winnica Lidla × Vivino</title>
+  <style>
+    :root {
+      --bg: #faf7f5;
+      --surface: #fff;
+      --text: #1a1210;
+      --muted: #6b5e58;
+      --border: #e8ddd6;
+      --accent: #7b1e3a;
+      --accent-soft: #f3e4ea;
+      --white-wine: #f5e6a8;
+      --red-wine: #8b2635;
+      --sparkling: #c9a227;
+      --rating-high: #1db954;
+      --rating-mid: #f5a623;
+      --rating-low: #999;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #4a0e1f 0%, #7b1e3a 100%);
+      color: #fff;
+      padding: 2rem 1.5rem 1.5rem;
+    }
+    header h1 { margin: 0 0 .25rem; font-size: 1.75rem; font-weight: 700; }
+    header p { margin: 0; opacity: .85; font-size: .95rem; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem 3rem; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      align-items: center;
+      padding: 1.25rem 0;
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 10;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem; flex: 1; }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: .45rem .9rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: .875rem;
+      transition: all .15s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .sort-wrap { display: flex; align-items: center; gap: .5rem; }
+    .sort-wrap label,
+    .price-filter label { font-size: .875rem; color: var(--muted); white-space: nowrap; }
+    .price-filter {
+      display: flex;
+      align-items: center;
+      gap: .45rem;
+      flex-wrap: wrap;
+    }
+    .price-filter input {
+      width: 5.75rem;
+      padding: .45rem .55rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      font-size: .875rem;
+    }
+    select {
+      padding: .45rem .75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      font-size: .875rem;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      font-size: .875rem;
+      color: var(--muted);
+    }
+    .stats strong { color: var(--text); }
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.04);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th {
+      text-align: left;
+      padding: .85rem 1rem;
+      background: #f5efeb;
+      border-bottom: 1px solid var(--border);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td { padding: .75rem 1rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #fdf9f7; }
+    .wine-name { font-weight: 600; }
+    .match { font-size: .8rem; color: var(--muted); margin-top: .15rem; }
+    .badge {
+      display: inline-block;
+      padding: .15rem .55rem;
+      border-radius: 999px;
+      font-size: .75rem;
+      font-weight: 600;
+    }
+    .badge-white { background: var(--white-wine); color: #5c4a00; }
+    .badge-red { background: #fde8eb; color: var(--red-wine); }
+    .badge-sparkling { background: #fff8e1; color: #7a5c00; }
+    .rating {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .rating-dot {
+      width: .55rem;
+      height: .55rem;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .rating-high .rating-dot { background: var(--rating-high); }
+    .rating-mid .rating-dot { background: var(--rating-mid); }
+    .rating-low .rating-dot { background: var(--rating-low); }
+    .rating-none { color: var(--muted); font-weight: 400; font-size: .875rem; }
+    .links { display: flex; gap: .5rem; flex-wrap: wrap; }
+    .links a {
+      font-size: .8rem;
+      color: var(--accent);
+      text-decoration: none;
+      padding: .2rem .5rem;
+      border: 1px solid var(--accent-soft);
+      border-radius: 6px;
+      background: var(--accent-soft);
+    }
+    .links a:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .empty { text-align: center; padding: 3rem; color: var(--muted); }
+    .error { color: var(--accent); font-weight: 600; }
+    @media (max-width: 700px) {
+      .hide-sm { display: none; }
+      header h1 { font-size: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Winnica Lidla × Vivino</h1>
+      <p>Lista win wytrawnych z ocenami Vivino · ostatnia aktualizacja w danych</p>
+    </div>
+  </header>
+  <div class="container">
+    <div class="toolbar">
+      <div class="filters" id="filters">
+        <button class="btn active" data-cat="all">Wszystkie</button>
+        <button class="btn" data-cat="white">Białe</button>
+        <button class="btn" data-cat="red">Czerwone</button>
+        <button class="btn" data-cat="sparkling">Musujące</button>
+      </div>
+      <div class="sort-wrap">
+        <label for="sort">Sortuj:</label>
+        <select id="sort">
+          <option value="rating-desc">Ocena Vivino ↓</option>
+          <option value="rating-asc">Ocena Vivino ↑</option>
+          <option value="price-asc">Cena ↑</option>
+          <option value="price-desc">Cena ↓</option>
+          <option value="name-asc">Nazwa A–Z</option>
+        </select>
+      </div>
+      <div class="price-filter">
+        <label for="priceMin">Cena:</label>
+        <input id="priceMin" type="number" min="0" step="1" inputmode="decimal" placeholder="od">
+        <span>–</span>
+        <input id="priceMax" type="number" min="0" step="1" inputmode="decimal" placeholder="do">
+        <button class="btn" id="clearPrice" type="button">Wyczyść</button>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Wino</th>
+            <th>Kategoria</th>
+            <th>Cena</th>
+            <th class="hide-sm">Szczep</th>
+            <th class="hide-sm">Kraj</th>
+            <th>Ocena</th>
+            <th>Linki</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+  <script>
+    let WINES = [];
+    let category = "all";
+    let sortBy = "rating-desc";
+    let priceMin = null;
+    let priceMax = null;
+
+    function ratingClass(r) {
+      if (r == null) return "rating-none";
+      if (r >= 4.0) return "rating rating-high";
+      if (r >= 3.5) return "rating rating-mid";
+      return "rating rating-low";
+    }
+
+    function badgeClass(cat) {
+      return "badge badge-" + cat;
+    }
+
+    function sortWines(list) {
+      const copy = [...list];
+      copy.sort((a, b) => {
+        switch (sortBy) {
+          case "rating-desc":
+            if (a.rating == null && b.rating == null) return a.name.localeCompare(b.name, "pl");
+            if (a.rating == null) return 1;
+            if (b.rating == null) return -1;
+            return b.rating - a.rating || (a.price ?? 9e9) - (b.price ?? 9e9);
+          case "rating-asc":
+            if (a.rating == null && b.rating == null) return a.name.localeCompare(b.name, "pl");
+            if (a.rating == null) return 1;
+            if (b.rating == null) return -1;
+            return a.rating - b.rating || a.name.localeCompare(b.name, "pl");
+          case "price-asc":
+            return (a.price ?? 9e9) - (b.price ?? 9e9) || a.name.localeCompare(b.name, "pl");
+          case "price-desc":
+            return (b.price ?? -1) - (a.price ?? -1) || a.name.localeCompare(b.name, "pl");
+          case "name-asc":
+            return a.name.localeCompare(b.name, "pl");
+          default:
+            return 0;
+        }
+      });
+      return copy;
+    }
+
+    function parsePriceInput(value) {
+      const trimmed = String(value).trim().replace(",", ".");
+      if (!trimmed) return null;
+      const parsed = Number(trimmed);
+      return Number.isFinite(parsed) ? parsed : null;
+    }
+
+    function filtered() {
+      const list = category === "all"
+        ? WINES
+        : WINES.filter(w => w.category === category);
+      const byPrice = list.filter(w => {
+        if (w.price == null) return priceMin == null && priceMax == null;
+        if (priceMin != null && w.price < priceMin) return false;
+        if (priceMax != null && w.price > priceMax) return false;
+        return true;
+      });
+      return sortWines(byPrice);
+    }
+
+    function renderStats(list) {
+      const rated = list.filter(w => w.rating != null).length;
+      const avg = rated
+        ? (list.filter(w => w.rating != null).reduce((s, w) => s + w.rating, 0) / rated).toFixed(2)
+        : "—";
+      document.getElementById("stats").innerHTML =
+        `<span><strong>${list.length}</strong> win</span>` +
+        `<span><strong>${rated}</strong> z oceną Vivino</span>` +
+        `<span>Średnia ocena: <strong>${avg}</strong></span>` +
+        `<span>Cena: <strong>${priceMin ?? "0"}–${priceMax ?? "∞"} zł</strong></span>`;
+    }
+
+    function render() {
+      const list = filtered();
+      renderStats(list);
+      const tbody = document.getElementById("tbody");
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="empty">Brak win w tej kategorii</td></tr>';
+        return;
+      }
+      tbody.innerHTML = list.map((w, i) => {
+        const ratingHtml = w.rating != null
+          ? `<span class="${ratingClass(w.rating)}"><span class="rating-dot"></span>${w.ratingStr}</span>`
+          : '<span class="rating-none">brak</span>';
+        const match = w.matchName && w.matchName !== "NO MATCH"
+          ? `<div class="match">${escapeHtml(w.matchName)}</div>` : "";
+        const links = [
+          w.lidlUrl ? `<a href="${escapeAttr(w.lidlUrl)}" target="_blank" rel="noopener">Lidl</a>` : "",
+          w.vivinoUrl ? `<a href="${escapeAttr(w.vivinoUrl)}" target="_blank" rel="noopener">Vivino</a>` : "",
+        ].filter(Boolean).join("");
+        return `<tr>
+          <td>${i + 1}</td>
+          <td><div class="wine-name">${escapeHtml(w.name)}</div>${match}</td>
+          <td><span class="${badgeClass(w.category)}">${escapeHtml(w.categoryLabel)}</span></td>
+          <td>${w.priceStr ? w.priceStr + " zł" : "—"}</td>
+          <td class="hide-sm">${escapeHtml(w.grape || "—")}</td>
+          <td class="hide-sm">${escapeHtml(w.country || "—")}</td>
+          <td>${ratingHtml}</td>
+          <td><div class="links">${links || "—"}</div></td>
+        </tr>`;
+      }).join("");
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+    function escapeAttr(s) { return escapeHtml(s); }
+
+    document.getElementById("filters").addEventListener("click", e => {
+      const btn = e.target.closest("[data-cat]");
+      if (!btn) return;
+      category = btn.dataset.cat;
+      document.querySelectorAll("#filters .btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      render();
+    });
+    document.getElementById("sort").addEventListener("change", e => {
+      sortBy = e.target.value;
+      render();
+    });
+    document.getElementById("priceMin").addEventListener("input", e => {
+      priceMin = parsePriceInput(e.target.value);
+      render();
+    });
+    document.getElementById("priceMax").addEventListener("input", e => {
+      priceMax = parsePriceInput(e.target.value);
+      render();
+    });
+    document.getElementById("clearPrice").addEventListener("click", () => {
+      priceMin = null;
+      priceMax = null;
+      document.getElementById("priceMin").value = "";
+      document.getElementById("priceMax").value = "";
+      render();
+    });
+
+    fetch("./wines.json")
+      .then((r) => r.json())
+      .then((data) => { WINES = data; render(); })
+      .catch(() => {
+        document.getElementById("stats").innerHTML =
+          '<span class="error">Nie udało się załadować wines.json</span>';
+      });
+  </script>
+</body>
+</html>
