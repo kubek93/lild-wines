@@ -477,15 +477,12 @@ git commit -m "feat: add candidate scoring and best-match selection"
   - `parseLidlPage(html: string, category: Category): Omit<Wine, "id">[]` — parse one category page into wines (no id assigned yet).
   - `CATEGORY_SLUGS: Record<Category, string>` and `scrapeLidl(): Promise<Wine[]>` — fetch all 3 categories across pages, assign sequential ids, dedupe by `lidlUrl`.
 
-- [ ] **Step 1: Capture the fixture**
+- [ ] **Step 1: Fixture is pre-staged**
 
-Run (one-off, outside tests):
-```bash
-curl -s -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124.0 Safari/537.36" \
-  "https://winnicalidla.pl/kategorie/wszystkie-wina/czerwone-wytrawne" \
-  -o test/fixtures/lidl-category.html
-```
-Open the file, confirm it contains `li.product-item` cards. If the markup differs from the Python selectors, update Step 3's selectors to match what you see.
+`test/fixtures/lidl-category.html` is already committed (a live capture of the
+`czerwone-wytrawne` category, 37 `li.product-item` cards, prices like `49,99 zł`).
+Do not re-fetch. The Python selectors (`li.product-item`, `a.product-item-link`,
+`.price`) were re-validated against this capture on 2026-06-24.
 
 - [ ] **Step 2: Write the failing test `test/lidl-scraper.test.ts`**
 
@@ -636,20 +633,27 @@ git commit -m "feat: add HTTP helper and Lidl category scraper"
 - Consumes: `Candidate` type; `cheerio`; `fetchText` (only in the live path).
 - Produces:
   - `SEARCH_URL = "https://www.vivino.com/search/wines?q="`.
-  - `parseCandidates(html: string): Candidate[]` — every `/w/` result anchor → `{name, rating, vivinoUrl}` (absolute URL, rating parsed from anchor text or `null`).
+  - `parseCandidates(html: string): Candidate[]` — each `[data-testid="wineCard"]` → `{name, rating, vivinoUrl}`. URL from `[data-testid="vintagePageLink"]` href (absolute, query stripped, deduped by path). Name from the card's `aria-label`/`img[alt]`. Rating from `[class*="averageValue"]` text (`0`/empty → `null`).
   - `searchVivino(query: string, fetcher?: (url: string) => Promise<string>): Promise<Candidate[]>` — builds the URL, fetches (injectable for tests), parses. Default fetcher is `fetchText`.
 
-- [ ] **Step 1: Capture the fixture**
+> **Real-structure note (validated against a live capture 2026-06-24):** Vivino
+> search results are server-rendered cards `[data-testid="wineCard"]`. The link
+> is `[data-testid="vintagePageLink"]` with href `/en/<slug>/w/<id>?...` (note the
+> `/en/` prefix — there is NO bare `https://www.vivino.com/w/...` form). The wine
+> **name** lives in the bottle image's `aria-label`/`alt` (the anchor's own text is
+> empty), and the **rating** lives in a sibling `[class*="averageValue"]` element,
+> NOT in the anchor text. Webpack hashes the full class names (e.g.
+> `vivinoRating__averageValue--3bOle`), so match by the stable `data-testid`
+> attributes and a `[class*="averageValue"]` substring selector — never the hashed
+> suffix.
 
-Run (one-off):
-```bash
-curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36" \
-  "https://www.vivino.com/search/wines?q=rioja%20reserva" \
-  -o test/fixtures/vivino-search.html
-```
-Open it; confirm it contains anchors with `/w/` in `href`. If Vivino's markup differs, adjust the selector in Step 3.
+- [ ] **Step 1: Fixture is pre-staged**
 
-- [ ] **Step 2: Write the failing test `test/vivino-client.test.ts`** (the fixture guarantees ≥1 result)
+`test/fixtures/vivino-search.html` is already committed (a live capture of
+`https://www.vivino.com/search/wines?q=rioja%20reserva`, 24 result cards, ratings
+present). Do not re-fetch. Confirm it loads in the test below.
+
+- [ ] **Step 2: Write the failing test `test/vivino-client.test.ts`** (the fixture has 24 cards, several rated)
 
 ```ts
 import { test, expect } from "vitest";
@@ -658,13 +662,17 @@ import { parseCandidates, searchVivino } from "../src/vivino/client.js";
 
 const html = readFileSync("test/fixtures/vivino-search.html", "utf-8");
 
-test("parses search results into candidates with absolute urls", () => {
+test("parses search cards into named, rated candidates with /w/ urls", () => {
   const cands = parseCandidates(html);
   expect(cands.length).toBeGreaterThan(0);
   for (const c of cands) {
-    expect(c.vivinoUrl).toMatch(/^https:\/\/www\.vivino\.com\/w\//);
-    expect(c.rating === null || (c.rating >= 0 && c.rating <= 5)).toBe(true);
+    expect(c.vivinoUrl.startsWith("https://www.vivino.com/")).toBe(true);
+    expect(c.vivinoUrl).toContain("/w/");
+    expect(c.name.length).toBeGreaterThan(0);
+    expect(c.rating === null || (c.rating > 0 && c.rating <= 5)).toBe(true);
   }
+  // the fixture contains at least one rated candidate
+  expect(cands.some((c) => c.rating !== null)).toBe(true);
 });
 
 test("searchVivino uses the injected fetcher", async () => {
@@ -686,18 +694,25 @@ export function parseCandidates(html: string): Candidate[] {
   const $ = cheerio.load(html);
   const out: Candidate[] = [];
   const seen = new Set<string>();
-  $('a[href*="/w/"]').each((_, el) => {
-    let href = ($(el).attr("href") ?? "").split("?")[0];
-    if (!href) return;
+  $('[data-testid="wineCard"]').each((_, el) => {
+    const card = $(el);
+    let href = (card.find('[data-testid="vintagePageLink"]').first().attr("href") ?? "").split("?")[0];
+    if (!href || !href.includes("/w/")) return;
     if (href.startsWith("/")) href = "https://www.vivino.com" + href;
-    if (!href.includes("/w/") || seen.has(href)) return;
+    if (seen.has(href)) return;
     seen.add(href);
 
-    const text = $(el).text().replace(/\s+/g, " ").trim();
-    const ratingMatch = text.match(/\b([0-5]\.\d)\b/);
-    const rating = ratingMatch ? Number(ratingMatch[1]) : null;
-    const name = (ratingMatch ? text.slice(0, ratingMatch.index).trim() : text) || text.slice(0, 80);
-    out.push({ name, rating, vivinoUrl: href });
+    const name = (
+      card.find("[aria-label]").first().attr("aria-label") ??
+      card.find("img[alt]").first().attr("alt") ??
+      ""
+    ).replace(/\s+/g, " ").trim();
+
+    const avgText = card.find('[class*="averageValue"]').first().text().trim();
+    const avg = Number(avgText);
+    const rating = Number.isFinite(avg) && avg > 0 ? avg : null;
+
+    if (name) out.push({ name, rating, vivinoUrl: href });
   });
   return out;
 }
@@ -1517,5 +1532,5 @@ git commit -m "ci: add manual update workflow, README, and seed overrides"
 
 - **Spec coverage:** scrape (Task 5), smart matching = normalize/variants/score/orchestrate (Tasks 2,3,4,9), flag-don't-guess (Tasks 4,9 threshold), incremental persistence (Task 8 `lookupSet` + Task 11 resumable loop), average-rating-only HTTP (Task 6, no headless), rate-limit batch+backoff (Task 7), committed `data/` + Pages deploy (Task 12), static site (Task 10), stupid-easy dev (Task 1 scripts + Task 12 README). All spec sections map to a task.
 - **Type consistency:** `Wine`/`Candidate`/`Rating`/`Override`/`DisplayWine` defined in Tasks 1 & 8 and used unchanged downstream. `matchWine`, `searchVivino`, `bestMatch`, `lookupSet`, `upsertRating`, `mergeForDisplay`, `buildSite` signatures match across producing and consuming tasks.
-- **Fixture caveat:** Tasks 5 & 6 depend on live markup captured once into `test/fixtures/`. If a captured page's selectors differ from the code, adjust the selector in that task's Step 3 before moving on — the test will tell you.
+- **Fixtures pre-staged:** `test/fixtures/lidl-category.html` and `test/fixtures/vivino-search.html` are committed live captures (2026-06-24), and the selectors in Tasks 5 & 6 were validated against them. Tasks 5/6 do not re-fetch; their tests are deterministic and offline.
 ```
