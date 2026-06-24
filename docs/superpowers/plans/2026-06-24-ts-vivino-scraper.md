@@ -10,7 +10,7 @@
 
 ## Global Constraints
 
-- **Node 20** (pin via `.nvmrc`); use native global `fetch`.
+- **Node 22** (`.nvmrc`=`22`, CI `node-version: 22`, `engines` floor `>=20`); use native global `fetch`.
 - **No headless browser**, no live-network tests in CI — parsers tested against committed fixtures only.
 - **Average rating only** — never capture or display rating counts.
 - **Scope: dry wines, 3 categories** — `white` (`biale-wytrawne`), `red` (`czerwone-wytrawne`), `sparkling` (`musujace-wytrawne`).
@@ -94,7 +94,7 @@
 
 `.nvmrc`:
 ```
-20
+22
 ```
 
 `.gitignore`:
@@ -1455,7 +1455,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - run: npm ci
       - run: npm run build
@@ -1486,7 +1486,7 @@ GitHub Pages.
 ## Develop
 
 ```bash
-nvm use          # Node 20
+nvm use          # Node 22
 npm install
 npm run build    # scrape -> match -> build site
 npm run dev      # serve site/ locally
