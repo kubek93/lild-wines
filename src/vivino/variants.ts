@@ -13,7 +13,7 @@ export function queryVariants(
 
   if (wine.name.includes(",")) {
     const baseParts = base.split(/\s+/).filter(Boolean);
-    if (baseParts.length >= 2) variants.push(`${baseParts[1]} ${baseParts[0]}`);
+    if (baseParts.length >= 2) variants.push([...baseParts.slice(1), baseParts[0]].join(" "));
   }
 
   if (grape && !GENERIC_GRAPES.has(grape)) variants.push(`${base} ${grape}`);
