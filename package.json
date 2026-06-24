@@ -1,0 +1,25 @@
+{
+  "name": "winnica-lidla-vivino",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "scrape": "tsx src/cli.ts scrape",
+    "match": "tsx src/cli.ts match",
+    "site": "tsx src/cli.ts site",
+    "build": "tsx src/cli.ts build",
+    "dev": "tsx src/cli.ts site && npx --yes serve site",
+    "scrape:live": "tsx src/cli.ts scrape --live",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^20.16.0"
+  }
+}
