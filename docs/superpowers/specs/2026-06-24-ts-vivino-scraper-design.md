@@ -37,7 +37,7 @@ command runs everything, deterministic fixture-based tests).
 
 ## Architecture
 
-Plain Node 20 + TypeScript, executed with `tsx` (no transpile step in dev).
+Plain Node 22 + TypeScript, executed with `tsx` (no transpile step in dev).
 `cheerio` for HTML parsing. The website is a zero-build static `index.html` that
 loads a generated `wines.json`; the existing Python-version UI is ported as-is.
 A single CLI orchestrates the pipeline. One GitHub Action runs it on manual
@@ -206,7 +206,7 @@ full run; later runs usually touch only a handful of wines.
 - Granular scripts: `npm run scrape`, `npm run match`, `npm run match -- --only-flagged`,
   `npm run site`.
 - `npm test` runs the fixture-based suite.
-- `.nvmrc` pins Node 20; all code is `tsx`-run TypeScript — **no build/transpile
+- `.nvmrc` pins Node 22; all code is `tsx`-run TypeScript — **no build/transpile
   step in dev**.
 - `README` with a 4-line quickstart.
 
@@ -215,7 +215,7 @@ full run; later runs usually touch only a handful of wines.
 - Trigger: `workflow_dispatch` only (manual button).
 - Permissions: `contents: write` (commit `data/`) + `pages: write` + `id-token: write`
   (deploy Pages).
-- Steps: checkout → setup Node 20 → `npm ci` → `npm run build` → commit `data/`
+- Steps: checkout → setup Node 22 → `npm ci` → `npm run build` → commit `data/`
   changes with a bot message (skip if no diff) → upload `site/` artifact → deploy
   to GitHub Pages.
 - GitHub Pages is configured to deploy from the Action (not a branch).
