@@ -27,3 +27,16 @@ test("flags when no candidate clears the threshold", async () => {
   expect(r.status).toBe("flagged");
   expect(r.rating).toBeNull();
 });
+
+test("a search that throws on one variant does not abort the match", async () => {
+  let calls = 0;
+  const search = async (): Promise<Candidate[]> => {
+    calls++;
+    if (calls === 1) throw new Error("network blip on first variant");
+    return [{ name: "Rioja Reserva", rating: 3.9, vivinoUrl: "https://www.vivino.com/en/x/w/9" }];
+  };
+  const r = await matchWine(wine, { throttle, search });
+  expect(calls).toBeGreaterThan(1);          // it tried a second variant
+  expect(r.status).toBe("matched");          // and succeeded despite the first throw
+  expect(r.rating).toBe(3.9);
+});
