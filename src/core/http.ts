@@ -7,13 +7,15 @@ const HEADERS = {
 export async function fetchText(url: string): Promise<string> {
   let lastErr: unknown;
   for (let attempt = 0; attempt < 3; attempt++) {
+    let res: Response;
     try {
-      const res = await fetch(url, { headers: HEADERS });
-      if (res.ok) return await res.text();
-      throw new Error(`HTTP ${res.status} for ${url}`);
+      res = await fetch(url, { headers: HEADERS });
     } catch (err) {
       lastErr = err;
+      continue;
     }
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+    return await res.text();
   }
   throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
 }

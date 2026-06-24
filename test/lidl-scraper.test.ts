@@ -13,6 +13,7 @@ test("parses wine cards into structured wines", () => {
   expect(w.lidlUrl).toMatch(/^https?:\/\//);
   // price is either a number or null, never NaN
   expect(w.pricePln === null || Number.isFinite(w.pricePln)).toBe(true);
+  expect(wines[0].pricePln).toBe(49.99);
 });
 
 test("extracts grape and country from product cards", () => {

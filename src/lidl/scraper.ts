@@ -55,6 +55,7 @@ export async function scrapeLidl(): Promise<Wine[]> {
   for (const category of Object.keys(CATEGORY_SLUGS) as Category[]) {
     const slug = CATEGORY_SLUGS[category];
     for (let p = 1; p <= MAX_PAGES; p++) {
+      if (p > 1) await sleep(PAGE_DELAY_MS);
       const url = BASE + slug + (p > 1 ? `?p=${p}` : "");
       const html = await fetchText(url);
       const items = parseLidlPage(html, category);
@@ -67,7 +68,6 @@ export async function scrapeLidl(): Promise<Wine[]> {
         seen.add(it.lidlUrl);
         wines.push({ id: ++id, ...it });
       }
-      await sleep(PAGE_DELAY_MS);
     }
   }
   return wines;
