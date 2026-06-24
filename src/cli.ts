@@ -34,12 +34,13 @@ async function cmdScrape(): Promise<void> {
 
 async function cmdMatch(): Promise<void> {
   const wines = readWines();
+  const ratings = readRatings();
   const throttle = new Throttle();
-  const todo = lookupSet(wines, readRatings());
+  const todo = lookupSet(wines, ratings);
   console.log(`Looking up ${todo.length} wines (new + flagged)`);
   await runMatch({
     wines,
-    ratings: readRatings(),
+    ratings,
     throttle,
     onProgress: (ratings) => writeRatings(ratings),
   });
