@@ -234,7 +234,7 @@ export function normalizeName(raw: string): string {
   s = s.replace(/\s*[|]\s*/g, " ");
   s = s.replace(/\b0[.,]75\s*l\b/g, " ");
   s = s.replace(/\b\d{3,4}\s*ml\b/g, " ");
-  s = s.replace(/\b\d{1,2}(?:[.,]\d)?\s*%\b/g, " ");
+  s = s.replace(/\b\d{1,2}(?:[.,]\d)?\s*%/g, " ");
   s = s.replace(/\b(19|20)\d{2}\b/g, " ");
   s = s.replace(/\bwytrawne\b/g, " ");
   s = s.replace(/[,.;:]/g, " ");
