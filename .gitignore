@@ -3,3 +3,4 @@ site/wines.json
 site/review.html
 *.log
 .DS_Store
+python-version/
