@@ -13,14 +13,18 @@ interface RunMatchDeps {
   throttle: Throttle;
   search?: (query: string) => Promise<Candidate[]>;
   onProgress?: (ratings: Rating[]) => void;
+  onWine?: (wine: Wine, rating: Rating, index: number, total: number) => void;
 }
 
+// Iterates exactly the wines it is given; the caller decides the work set (all, or new+flagged).
 export async function runMatch(deps: RunMatchDeps): Promise<Rating[]> {
   let ratings = deps.ratings;
-  const todo = lookupSet(deps.wines, ratings);
-  for (const wine of todo) {
+  const total = deps.wines.length;
+  for (let i = 0; i < total; i++) {
+    const wine = deps.wines[i];
     const rating = await matchWine(wine, { throttle: deps.throttle, search: deps.search });
     ratings = upsertRating(ratings, rating);
+    deps.onWine?.(wine, rating, i, total);
     deps.onProgress?.(ratings);
   }
   return ratings;
@@ -33,16 +37,26 @@ async function cmdScrape(): Promise<void> {
 }
 
 async function cmdMatch(): Promise<void> {
+  const all = process.argv.includes("--all");
   const wines = readWines();
   const ratings = readRatings();
-  const throttle = new Throttle();
-  const todo = lookupSet(wines, ratings);
-  console.log(`Looking up ${todo.length} wines (new + flagged)`);
+  const throttle = new Throttle({
+    onRateLimit: (ms, attempt) =>
+      console.log(`  ⏳  limit zapytań Vivino — czekam ${ms / 1000}s (próba ${attempt})…`),
+  });
+  const todo = all ? wines : lookupSet(wines, ratings);
+  console.log(`Looking up ${todo.length} wines (${all ? "wszystkie" : "new + flagged"})`);
   await runMatch({
-    wines,
+    wines: todo,
     ratings,
     throttle,
     onProgress: (ratings) => writeRatings(ratings),
+    onWine: (wine, rating, index, total) => {
+      const tag = rating.status === "matched"
+        ? `✓ ${rating.rating} — ${rating.matchName}`
+        : "✗ flagged";
+      console.log(`  [${index + 1}/${total}] ${wine.name}  →  ${tag}`);
+    },
   });
   console.log("Ratings written -> data/ratings.json");
 }

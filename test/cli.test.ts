@@ -16,7 +16,7 @@ test("runMatch produces a rating per looked-up wine and persists via callback", 
   const out = await runMatch({
     wines,
     ratings: [],
-    throttle: new Throttle({ perBatch: 100, batchPauseMs: 0, sleep: async () => {} }),
+    throttle: new Throttle({ sleep: async () => {} }),
     search,
     onProgress: (r) => saved.push(r),
   });

@@ -1,6 +1,6 @@
 import { queryVariants } from "./variants.js";
 import { searchVivino } from "./client.js";
-import { bestMatch, CONFIDENCE_THRESHOLD } from "./score.js";
+import { pickMatch } from "./score.js";
 import type { Throttle } from "../core/throttle.js";
 import type { Wine, Rating, Candidate } from "../core/types.js";
 
@@ -11,7 +11,6 @@ interface MatchDeps {
 
 export async function matchWine(wine: Wine, deps: MatchDeps): Promise<Rating> {
   const search = deps.search ?? ((q: string) => searchVivino(q));
-  let best: { candidate: Candidate; score: number; query: string } | null = null;
 
   for (const query of queryVariants(wine)) {
     let candidates: Candidate[] = [];
@@ -20,21 +19,18 @@ export async function matchWine(wine: Wine, deps: MatchDeps): Promise<Rating> {
     } catch {
       continue;
     }
-    const m = bestMatch(wine, candidates);
-    if (m && (!best || m.score > best.score)) best = { ...m, query };
-    if (best && best.score >= CONFIDENCE_THRESHOLD) break;
+    const m = pickMatch(wine, candidates);
+    if (m) {
+      return {
+        id: wine.id, status: "matched",
+        rating: m.candidate.rating, matchName: m.candidate.name,
+        vivinoUrl: m.candidate.vivinoUrl, confidence: m.score, query,
+      };
+    }
   }
 
-  if (best && best.score >= CONFIDENCE_THRESHOLD) {
-    return {
-      id: wine.id, status: "matched",
-      rating: best.candidate.rating, matchName: best.candidate.name,
-      vivinoUrl: best.candidate.vivinoUrl, confidence: best.score, query: best.query,
-    };
-  }
   return {
     id: wine.id, status: "flagged", rating: null,
-    matchName: "", vivinoUrl: "",
-    confidence: best?.score ?? 0, query: best?.query ?? "",
+    matchName: "", vivinoUrl: "", confidence: 0, query: "",
   };
 }

@@ -2,6 +2,11 @@ name: Update wines
 
 on:
   workflow_dispatch:
+    inputs:
+      rescrape_lidl:
+        description: "Re-scrape Lidl wine list (overwrites data/wines.json). Vivino matches are never re-run or deleted."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -22,7 +27,13 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - name: Re-scrape Lidl (overwrite wine list)
+        if: ${{ inputs.rescrape_lidl }}
+        run: npm run scrape
+      - name: Match new + flagged wines against Vivino
+        run: npm run match
+      - name: Build site
+        run: npm run site
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
